@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T03:11:46.635Z",
+  "generatedAt": "2026-11-29T01:56:38.144Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -18,19 +18,19 @@
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 36
+      "count": 100
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 10
+      "count": 6
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
@@ -39,7 +39,7 @@
       "count": 13
     }
   ],
-  "itemCount": 64,
+  "itemCount": 63,
   "hotpepper": {},
   "items": [
     {
@@ -287,6 +287,18 @@
       "firstSeenAt": "2026-11-25T04:03:36.040Z"
     },
     {
+      "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcnRsZFM3OEQ1TFM5MDcxMnJabEZDamZYemtwMkFPbGZZVF9adHEtdk1vc1pROEtHOTA4dGRJQlBlN204NFIteEdjZ3gteWNGT1R5RHlSTnZfMURIcVdCVWp1UW9OaDdPN2c?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-11-29T01:56:35.351Z"
+    },
+    {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。 (2026年11月12日掲載)",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wOUFWUmZ2Z0NyekJ4N0RpM3JuYWFyVFVDTXdmU0llZy1xVXN1aUpuZzBVNVRJRjVGV2hyUjNIVGpuWmY0c1c5TklXMy0yLS1LZXA4UFhfcWszbm5DZ1Zucnp3?oc=5",
       "source": "ライブドアニュース",
@@ -426,7 +438,7 @@
       "title": "不二家の新業態カフェ東海エリア初出店 名古屋にオープン 11月1日からドーナツ半額",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qS2h5aHo1NEZWbFdlTzkwTno5dEVCOW8zclc5WS1MVnBxY2JvS3BnUFVwNXg0U2xzRGpzanpJeU55OTlZZ2FsbUJvamt4WHVkLVE?oc=5",
       "source": "静岡ライフ",
-      "pubDate": "Thu, 29 Oct 2026 02:20:38 GMT",
+      "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT",
       "area": "",
       "genres": [
         "カフェ"
@@ -749,30 +761,6 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-11-12T02:11:49.109Z"
-    },
-    {
-      "title": "元山駅東口すぐの五香南3丁目に「Cafe くろーりく」がこの冬オープン予定！サイフォンで淹れる自家焙煎コーヒーと厳選紅茶のカフェ",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95Z1RGbE1JRFIyXzZGYk56RkJDRkRBdEJscm84MnhXVGZnXzNNeEtMSFUwMmNSa1NLMkZpa09va3Y3R2JGYWJ4V1pCQmJPWlk?oc=5",
-      "source": "松戸つうしん",
-      "pubDate": "Tue, 29 Sep 2026 07:00:00 GMT",
-      "area": "松戸市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-18T22:58:30.740Z"
-    },
-    {
-      "title": "【千葉県初出店】舞浜・イクスピアリ®に「カスタマイズ麻辣湯」が登場！『極味薬膳スープ 菜菜麻辣湯』10月19日（月）フードコート内にオープン！ | 株式会社クリエイト・レストランツ・ホールディングスのプレスリリース",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LQWlYTTJ4MVUzeFdPd0dyYUd0VzNFekkyQXd2T0FEcmUtZnJneUVScS1ONHo5dW5WWU8tNnBSUFlhNEFlajBncmdSSDZnOU1IeEpZTWpzVEdGWVlTS0ppd25vWTB5bUt3Y0E?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Tue, 29 Sep 2026 05:10:01 GMT",
-      "area": "浦安市",
-      "genres": [
-        "レストラン"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-02T00:38:45.568Z"
     }
   ]
 }
