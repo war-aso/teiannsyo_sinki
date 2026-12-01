@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-30T02:35:09.985Z",
+  "generatedAt": "2026-12-01T09:48:40.781Z",
   "ttlDays": 60,
   "runLog": [
     {
       "label": "居酒屋・ダイニング系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 33
+      "count": 31
     },
     {
       "label": "専門料理系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 39
+      "count": 100
     },
     {
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 100
+      "count": 34
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 14
+      "count": 28
     }
   ],
-  "itemCount": 63,
+  "itemCount": 61,
   "hotpepper": {},
   "items": [
+    {
+      "title": "埼玉県の繁華街で客引きの集中取り締まり 「キャバクラ、ガールズバー」声かけした男を現行犯逮捕",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Va2RMcExzbm9FUlh5OUl1T081dUpmcFhlSE1RN0w1THhmdFZSSmt1OXdtWVdBcnFNSTVvNWc5OXJJTWZkX2lWaldxOFRkVGkxSVZMMDhONzRZekFUN2lVZUVFQ2FacElQ?oc=5",
+      "source": "Infoseek",
+      "pubDate": "Tue, 01 Dec 2026 09:04:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-01T09:48:38.171Z"
+    },
     {
       "title": "ペリエ千葉の地下に「くうや」と韓国料理bibim’が12/17オープン｜もんじゃは23時まで",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcWZoMW1oNVdfcmk1ZTMxemNmWXNGdV9DZVZWR2FQS2U1bXk3Yl9vRldmbmV2V2JTaGE5QUFCaFdBNExiV1pNY2ZLSzNaQ21NcWlmN0RxZVNZLWp3d1RmcWRvTExYMm12VTJnWEZLWWoyNEZXc054NWpfbmlMeWs0RGMta3BJYlNYdFE?oc=5",
@@ -75,6 +87,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-26T03:28:11.953Z"
+    },
+    {
+      "title": "11/26（木）稔台5丁目の中華料理「エイホウ飯店」が11時から再オープン、ヤオコーの隣の赤い看板のお店",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CX25QWVp0Q0xSV1plTlRJaVJQLTJ4RHNBeUhyYUlHMkZQWnlzXzJQSXFXekNBbHNubS1PU044NmZNQ1ltcGt2aHVvaVpLLVk?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Tue, 24 Nov 2026 02:26:29 GMT",
+      "area": "",
+      "genres": [
+        "中華"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-01T09:48:38.169Z"
     },
     {
       "title": "なぜキャバクラは深夜営業NG?ガールズバーとの違いは?風営法で定める「接待」の境界線とは?グレーな営業実態と規制緩和の是非を木曽崇氏と新宿区議が議論 - #アベプラ【平日よる9時~生放送】 - 企画 (ニュース) | 無料動画・見逃し配信を見るなら",
@@ -713,54 +737,6 @@
       "genres": [],
       "signal": "opening",
       "firstSeenAt": "2026-10-07T00:34:11.995Z"
-    },
-    {
-      "title": "セルフカフェ フィールズ南柏店が10/1オープン｜ドリンク1杯で時間無制限、営業時間・料金・駐車場",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iNzRrRERzRmNTbTB0ODV4dVFMVUpqM0hUeFJ4NUN5NXBLQjJPTDYzTGZINHgxVk9Ha3dqVTUyNXlHdDFHdnlUVUplbnhLSng3a3hGLWxHWGV2M0JMeDdFUFRka0RBOVlXalA4WjRDVUFwVjQ?oc=5",
-      "source": "ジモはる",
-      "pubDate": "Fri, 02 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-11T00:11:09.704Z"
-    },
-    {
-      "title": "【千葉県柏市出店】無人カフェ「セルフカフェフィールズ南柏店」10/1オープン！ドリンク1杯で時間無制限＆電源・Wi-Fi完備の自習・作業空間 | ウッドデザインパーク株式会社のプレスリリース",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uOGVPOGZQY3VfQmt1eFNENGNuNlhoQW9hSG9qQWt0bEFaT1dxZHBkcFFLcU5jZkxTbXBVMXV6M2lpTVBNVkRVMjhibDdqQ3F6dUFRWEpTSU5QRzMzUEpBNlBOMWM0ZUQxT2c?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-01T00:28:26.889Z"
-    },
-    {
-      "title": "【千葉県柏市出店】無人カフェ「セルフカフェフィールズ南柏店」10/1オープン！ドリンク1杯で時間無制限＆電源・Wi-Fi完備の自習・作業空間",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lZ0QyemJBUXktZ1Bjb0hkc0t6SVFNckdVSGhrRGlxTWZ3NVdyVlNuSWJ0eXJKNjAzbkZDLUpTbFNaLVJEQWZxQWNtTno4RWJ0bkNxUDI5NlNXVThnaXE2SHVtd0FGbHRubEVtTFIzaHhvdw?oc=5",
-      "source": "Infoseek",
-      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-21T23:58:04.871Z"
-    },
-    {
-      "title": "こめおが「割烹こめを」閉店を発表 料理人としても区切り「本当にありがとうございました」",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5NWZjZnRrVk42NnNJQnlSWjJ6N1Z3WW8xUEt6XzRFTExSMk1fc1NjZUFiQVV0YjF6UkpVSTJtWW5HRDl5emNHVjdpQVhDUENVYzV2alprRnVLQTl3?oc=5",
-      "source": "東スポWEB",
-      "pubDate": "Thu, 01 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "割烹"
-      ],
-      "signal": "hiring",
-      "firstSeenAt": "2026-11-12T02:11:49.109Z"
     }
   ]
 }
