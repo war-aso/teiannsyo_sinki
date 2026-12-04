@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:57:22.967Z",
+  "generatedAt": "2026-12-04T10:36:08.465Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -18,13 +18,13 @@
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 35
+      "count": 100
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": true,
-      "count": 7
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,35 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 18
+      "count": 48
     }
   ],
-  "itemCount": 60,
+  "itemCount": 62,
   "hotpepper": {},
   "items": [
+    {
+      "title": "鎌ケ谷駅東口近く、道野辺本町の「ドルチア」跡に寿司居酒屋「や台ずし 鎌ヶ谷駅前町」がオープンしていました",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhVGNXLXZBVFBGank1T25fYVFlMXFTSjBuR0xlRE1wNkcyUnVZTWVWcTRMTG52dDRubGh0NWxfX3FTcVY4WHVNVEZlRXItV1E?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Fri, 04 Dec 2026 01:01:17 GMT",
+      "area": "鎌ケ谷市",
+      "genres": [
+        "居酒屋",
+        "寿司"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-04T10:36:01.454Z"
+    },
+    {
+      "title": "【新店】Yellow千葉店が千葉駅前に誕生｜「ぱっかーん」オムライスの行列店、千葉県内2店舗目",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiVm1rTTZlSGRpOUZYenNwbVc5ZGdhWFFPSEpaXzBKOUVIMTFvT1o1ekxHNzR6SU94OXdRZlM4TDBwOUVjT0pzdTI2U2NiUUpYUlg4M2hyTF93NE9CLUVQaVptX0g?oc=5",
+      "source": "ぐんぐるブログ",
+      "pubDate": "Wed, 02 Dec 2026 13:57:07 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-04T10:36:01.456Z"
+    },
     {
       "title": "埼玉県の繁華街で客引きの集中取り締まり 「キャバクラ、ガールズバー」声かけした男を現行犯逮捕",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Va2RMcExzbm9FUlh5OUl1T081dUpmcFhlSE1RN0w1THhmdFZSSmt1OXdtWVdBcnFNSTVvNWc5OXJJTWZkX2lWaldxOFRkVGkxSVZMMDhONzRZekFUN2lVZUVFQ2FacElQ?oc=5",
