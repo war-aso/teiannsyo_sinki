@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:36:08.465Z",
+  "generatedAt": "2026-12-05T02:50:54.295Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -23,25 +23,37 @@
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 6
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 12
+      "count": 6
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 48
+      "count": 52
     }
   ],
-  "itemCount": 62,
+  "itemCount": 63,
   "hotpepper": {},
   "items": [
+    {
+      "title": "警察官をガールズバーに誘う 三宮の路上、20歳の女を客引きの疑いで逮捕 |事件・事故",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cXV4YndiWms5OHRveExWSkJWcUlOaDZlQWstX2xPeUowUlc4TmFQYUlQbVRud1BGdXQ0Qlk1ZVphNnNYTkZIV0luSEJ6Y1M1RDNWSUE4VVZ0M3RJenpjbmVMZUxJZDE1NWdN?oc=5",
+      "source": "神戸新聞",
+      "pubDate": "Fri, 04 Dec 2026 23:40:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-05T02:50:50.418Z"
+    },
     {
       "title": "鎌ケ谷駅東口近く、道野辺本町の「ドルチア」跡に寿司居酒屋「や台ずし 鎌ヶ谷駅前町」がオープンしていました",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhVGNXLXZBVFBGank1T25fYVFlMXFTSjBuR0xlRE1wNkcyUnVZTWVWcTRMTG52dDRubGh0NWxfX3FTcVY4WHVNVEZlRXItV1E?oc=5",
@@ -268,6 +280,16 @@
       "firstSeenAt": "2026-11-25T04:03:36.036Z"
     },
     {
+      "title": "【ペリエ千葉】地下１階飲食ゾーンを拡張し、新規２店舗がオープン多彩な食の選択を楽しみながら、思い思いの時間を過ごせる新たな食空間へ",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56QzJzMzRkeXZaWlUtNFdwclNTT2NPZGZZRFFmam82RmFZMjRPWHVUWmlkQXN0VGtDZTdReW96aDZZdm9MSVJZX3cwXzhXLTFLclNTX3QxNHhrLWhBQWhOcjlwcXBtcjZEQlE?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-11-15T00:56:29.587Z"
+    },
+    {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。…",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kWFY4ZmZpSC15c183NHpHOEs0QVBkQWNfbzJGQlI1a0xsb0dhWjRuS1Vtdl9CYlJaWC1wZV9qN25CN3phYnhaeUliMWpZY2VWSFBLbWNR?oc=5",
       "source": "フーズチャネル",
@@ -298,16 +320,6 @@
       "genres": [],
       "signal": "opening",
       "firstSeenAt": "2026-11-14T01:23:05.325Z"
-    },
-    {
-      "title": "【ペリエ千葉】地下１階飲食ゾーンを拡張し、新規２店舗がオープン多彩な食の選択を楽しみながら、思い思いの時間を過ごせる新たな食空間へ",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56QzJzMzRkeXZaWlUtNFdwclNTT2NPZGZZRFFmam82RmFZMjRPWHVUWmlkQXN0VGtDZTdReW96aDZZdm9MSVJZX3cwXzhXLTFLclNTX3QxNHhrLWhBQWhOcjlwcXBtcjZEQlE?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Fri, 13 Nov 2026 01:09:54 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-11-15T00:56:29.587Z"
     },
     {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。",
