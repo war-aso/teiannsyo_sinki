@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T02:50:54.295Z",
+  "generatedAt": "2026-12-06T02:13:30.528Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -39,9 +39,55 @@
       "count": 52
     }
   ],
-  "itemCount": 63,
+  "itemCount": 68,
   "hotpepper": {},
   "items": [
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yWnNubDQ4UmJQTml5RmZ5al80TXJPUF9SUzN0bTIycVluY0VzTklvNTFwd1FlYWRqenoyTDkxNEhCd3FnV0ZGNEctbmlacHBvajhaRlY2TDBuUjBSM0JCY2NlajFYYmtpS3pDbG83WkVWdw?oc=5",
+      "source": "Infoseek",
+      "pubDate": "Sat, 05 Dec 2026 07:15:36 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン | 株式会社そごう・西武のプレスリリース",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YLVVNcmlDendLTzhNbmFZZlBXNDc0QW5zM1daTVpsNV9PVGRUc1k4cVB5Mmd1bDV5d1YzZWFpVmZpa0dkZnRLNERnOVNoSE80cWhPdC1yZktlbHpBY0JwMTNLVlV4UmJ5dUE?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Sat, 05 Dec 2026 06:01:03 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン (2026年12月5日掲載)",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTVA2VnZjZGI5TkowRjY4MUh4V3U2S2R3b0hSX19hS2gzdTRuR0RCNEFIZFB0T1p6aE1meDNvbjh2SElqWHQ0VVR5Q1FBODhSYUpFeTVkNnVKa3ZHaXdiVW93?oc=5",
+      "source": "ライブドアニュース",
+      "pubDate": "Sat, 05 Dec 2026 06:01:03 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
+      "title": "PRESS | CLASSY.[クラッシィ]",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xcFJmWllqTUdfQWtyZUhDTWVzUnVENm9HYjM2dUtOTnZfZDdJR2hBZDZVT19ObkQwelI0SE82WFUtY3diUFJhQmx0Wk9ORHpRUTJjVERVcXM?oc=5",
+      "source": "CLASSY.[クラッシィ]",
+      "pubDate": "Sat, 05 Dec 2026 02:54:31 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.511Z"
+    },
     {
       "title": "警察官をガールズバーに誘う 三宮の路上、20歳の女を客引きの疑いで逮捕 |事件・事故",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cXV4YndiWms5OHRveExWSkJWcUlOaDZlQWstX2xPeUowUlc4TmFQYUlQbVRud1BGdXQ0Qlk1ZVphNnNYTkZIV0luSEJ6Y1M1RDNWSUE4VVZ0M3RJenpjbmVMZUxJZDE1NWdN?oc=5",
@@ -370,6 +416,16 @@
       "firstSeenAt": "2026-11-13T01:45:02.278Z"
     },
     {
+      "title": "オープンオーブン「サンドウィッチ」（千葉・市川） | お店紹介 | ふくあじ | J:COMチャンネルで放送中",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HU0p2OFNNYk5kUWRPRzNReFZDbUtfN0FFS3FWV2pnSElnbzJubDA0b1dGaDJEbk9tNVdKdmJ1UEFqUGpLcmhkVUFYN1c2c3I2Q19yMF9ieHk3dVVTUmZTWWJJbUFfWjAwSFhhMDU2ZmI?oc=5",
+      "source": "Fun! J:COM",
+      "pubDate": "Sat, 07 Nov 2026 08:00:00 GMT",
+      "area": "市川市",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.514Z"
+    },
+    {
       "title": "コロワイド 決算／4～9月、大戸屋・カフェ拡大で増収もコスト増や悪天候で減益に",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUGdDTXprdnU5d19VSkpRTU1OZGhmbEh3bV9DLTNwb0phUHpIdXNrN2gwb3lrTkw4dGVsMjJJdFhsOTFKRTlLaWpXRHRiZ2lHSnl0RmRhRXM?oc=5",
       "source": "流通ニュース",
@@ -586,6 +642,18 @@
       "firstSeenAt": "2026-10-30T00:46:12.406Z"
     },
     {
+      "title": "今春カフェオープン 地元のめぐみ丁寧に、憩いの場へ 谷屋呉服店（香取市） 【ちばの元気企業】",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95eEZ4bUQ4aWdMT1dJWUdCMVJ0bUxsbjFEc3hiTWxQbTF4Y0o2U1g4ZmxFaW5WSi1VX1hYMDlvM3JrZVFRMHl1MTZkQ3Q5QWh1dDdHcWdGdFM?oc=5",
+      "source": "千葉日報オンライン",
+      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
       "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51TjVZcVdvMzBPMThoUER2ZGVJaFF2a3AydzdOVjV5dmJpdmEtWTlxVkk5RlhsaUxkc21sTkNFVzBtMXdhMmNSdG9sal9MNTRzMnhSYWtIS1NTMkg2N2J4Z29nTXhRbTZuaW5ITkhQeGlqUlp0ODhEcXZIZw?oc=5",
       "source": "ニコニコニュース",
@@ -752,16 +820,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-09T01:09:04.394Z"
-    },
-    {
-      "title": "「れんげ食堂Toshu 五反田TOC店」オープン！",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WY1ZzSzhvMGNTZ0h0YmM2MkV4aFFrbzRlM1F0eGhXaXEwLTFHNzI2SzlBWUl0M1QtZHJja0o0TGs4RUpiSmJlelhMYS1wcmp2RE1QTF9TVUlkZVJENEM0ZTY3LVVDbUQyc1E?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Tue, 06 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-24T23:04:06.817Z"
     }
   ]
 }
