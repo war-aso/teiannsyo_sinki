@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T02:13:30.528Z",
+  "generatedAt": "2026-12-07T02:24:45.047Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -36,12 +36,34 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 52
+      "count": 54
     }
   ],
-  "itemCount": 68,
+  "itemCount": 71,
   "hotpepper": {},
   "items": [
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSWGZ4OEZQYjhKYTZxdTJMQjNfeGllU2VJT1o1VnphUC10SEZ2amJNYTVXaXNnaThSMkVuTzFub1M0WmwySUg5bl9hbHpuS1JDcmxtcXpB?oc=5",
+      "source": "フーズチャネル",
+      "pubDate": "Sun, 06 Dec 2026 09:42:28 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-07T02:24:41.467Z"
+    },
+    {
+      "title": "ラ・プティ・メルスリーが千葉初出店、そごうの婦人服フロアに",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRmlQQmkyZ255LTdDdHY1MkRCcXRqQjJtc0MyR2FYNFlfTjRhQTlhbDBRUkRfSUZGaXlSVHhlYWdVemkwVkhKSHJiWUJSazBxSUhRM2pkSTF6b0RDdzlHU2RfcTBKYk55?oc=5",
+      "source": "とれまがニュース",
+      "pubDate": "Sat, 05 Dec 2026 07:20:22 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-07T02:24:41.467Z"
+    },
     {
       "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yWnNubDQ4UmJQTml5RmZ5al80TXJPUF9SUzN0bTIycVluY0VzTklvNTFwd1FlYWRqenoyTDkxNEhCd3FnV0ZGNEctbmlacHBvajhaRlY2TDBuUjBSM0JCY2NlajFYYmtpS3pDbG83WkVWdw?oc=5",
@@ -297,7 +319,7 @@
       "title": "生ビール１０３円が何杯でも！千葉中央に居酒屋「新時代」２４日開店 ４日間限定",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4yT0RJb3dzN0JtSXI2QXJlVTE3eGw1RDV3S255UGVGZm5GZFU0dnNVUVd4YVRoVF9PMFBkS3RUU25CS0tuYVFIc2tOcjctQQ?oc=5",
       "source": "NEWSjp",
-      "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "pubDate": "Mon, 16 Nov 2026 06:00:00 GMT",
       "area": "",
       "genres": [
         "居酒屋"
@@ -314,6 +336,18 @@
       "genres": [],
       "signal": "opening",
       "firstSeenAt": "2026-11-19T02:27:30.486Z"
+    },
+    {
+      "title": "千葉県香取市の佐原にレトロカフェのお芋ってBETSUBARAがオープン",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE51Nl91VVNBSXhNeDROM2NWVUxpUXpEWm5PV1pEdDNMOU1Ldk5vbnJhazZjanFFWHFMMVY4VU1vWlNkclRlUDJV?oc=5",
+      "source": "Dellows News",
+      "pubDate": "Sun, 15 Nov 2026 10:19:09 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-07T02:24:41.467Z"
     },
     {
       "title": "【ペリエ千葉】地下１階飲食ゾーンを拡張し、新規２店舗がオープン多彩な食の選択を楽しみながら、思い思いの時間を過ごせる新",
