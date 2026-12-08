@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T02:24:45.047Z",
+  "generatedAt": "2026-12-08T07:03:02.822Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -36,12 +36,36 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 54
+      "count": 53
     }
   ],
-  "itemCount": 71,
+  "itemCount": 73,
   "hotpepper": {},
   "items": [
+    {
+      "title": "千葉県初出店！そごう千葉店にカフェ「ラ・プティ・メルスリー」 限定ケーキや生パスタも（ちばとぴ！ニュース）",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zS3RiYzVKRjV1UVBJS1Jma1BfM09YM25CXzVPbHA2WjNvOE5WcmpCMUZZTjBOdkNyQWhpTFFJQWVZNnV3VkMxazIxUlh1bE4ybUh1UDNkRUdlU2FrYnd0M1kzRkM4Rm9tblJLRzNTUDA1ajdwQzh4d0lsdWJFb1E?oc=5",
+      "source": "Yahoo!ニュース",
+      "pubDate": "Mon, 07 Dec 2026 09:00:31 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-08T07:02:57.597Z"
+    },
+    {
+      "title": "【お芋ってBETSUBARA】 千葉県香取市の佐原でレトロカフェがオープン。 自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。 | 一般社団法人あいのてのプレスリリース",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tVXJ1THpSNC1LVlZEamNqekpXb2YzOTZrOW1rc0VFZXA2ZlZuaHE3X09Kc25kajk4d2FJV1AySThrdWVCZTRIbVZVMEc2MmlWS296dzVrN0lacnc3a3VmZmtweVd0bEtXVlE?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Mon, 07 Dec 2026 03:55:52 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-08T07:02:57.598Z"
+    },
     {
       "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBSWGZ4OEZQYjhKYTZxdTJMQjNfeGllU2VJT1o1VnphUC10SEZ2amJNYTVXaXNnaThSMkVuTzFub1M0WmwySUg5bl9hbHpuS1JDcmxtcXpB?oc=5",
@@ -109,6 +133,18 @@
       "genres": [],
       "signal": "opening",
       "firstSeenAt": "2026-12-06T02:13:27.511Z"
+    },
+    {
+      "title": "本町通り沿い、宮本2丁目の「Spice Bar En」跡にベトナムカフェ「ボーちゃんカフェ 宮本店」が12/6（日）オープン！タピオカドリンクやバインミーを気軽に",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSjkwZExhaXA5TU45NHY4emRBNWlBdnVqSnFlR2lNTUEwQ1Z1c1B4LUFLVm9rWTQ4SnhEX0RNTzNZc0hPcGVPX0dOc3diOGhaRXc?oc=5",
+      "source": "船橋つうしん",
+      "pubDate": "Sat, 05 Dec 2026 02:46:45 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-08T07:02:57.597Z"
     },
     {
       "title": "警察官をガールズバーに誘う 三宮の路上、20歳の女を客引きの疑いで逮捕 |事件・事故",
@@ -842,18 +878,6 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-10-11T00:11:09.705Z"
-    },
-    {
-      "title": "【10月1日オープン】千葉・柏駅徒歩2分に「あて劇場 ろまん坐」｜三大名物の創作和食居酒屋",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TTGxHMUVZUEhET0NsQVVQUWpFcThuSFNaVmVKU05jUjZnclFmQlF1VUhEbGhvRWpMUWdFTGlPZXZ1ZWtlalRaYXZTRHp0RHd0cWdabWU4YWU2VnIxbExxeEJkaXk?oc=5",
-      "source": "ぐんぐるブログ",
-      "pubDate": "Thu, 08 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "居酒屋"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-09T01:09:04.394Z"
     }
   ]
 }
