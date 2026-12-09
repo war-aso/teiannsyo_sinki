@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:03:02.822Z",
+  "generatedAt": "2026-12-09T05:30:12.167Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 53
+      "count": 47
     }
   ],
-  "itemCount": 73,
+  "itemCount": 75,
   "hotpepper": {},
   "items": [
+    {
+      "title": "そごう千葉店に県初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMjMwbVJIMEVWWVFIYzZyZTU3Wk1JMm0yUDBLdmpTenBodEdvVWpnTHBfZFZYQWNFQ3Q0Y1dJUXFOUE5CZ1hJT1A1OTAzY1lSbWhzdXpkTGpfVlRTRTJz?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "pubDate": "Tue, 08 Dec 2026 07:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-09T05:30:05.701Z"
+    },
     {
       "title": "千葉県初出店！そごう千葉店にカフェ「ラ・プティ・メルスリー」 限定ケーキや生パスタも（ちばとぴ！ニュース）",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zS3RiYzVKRjV1UVBJS1Jma1BfM09YM25CXzVPbHA2WjNvOE5WcmpCMUZZTjBOdkNyQWhpTFFJQWVZNnV3VkMxazIxUlh1bE4ybUh1UDNkRUdlU2FrYnd0M1kzRkM4Rm9tblJLRzNTUDA1ajdwQzh4d0lsdWJFb1E?oc=5",
@@ -89,7 +101,7 @@
       "firstSeenAt": "2026-12-07T02:24:41.467Z"
     },
     {
-      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン｜Infoseekニュース",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yWnNubDQ4UmJQTml5RmZ5al80TXJPUF9SUzN0bTIycVluY0VzTklvNTFwd1FlYWRqenoyTDkxNEhCd3FnV0ZGNEctbmlacHBvajhaRlY2TDBuUjBSM0JCY2NlajFYYmtpS3pDbG83WkVWdw?oc=5",
       "source": "Infoseek",
       "pubDate": "Sat, 05 Dec 2026 07:15:36 GMT",
@@ -99,6 +111,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9rcy1zODlJY2pLSXVIWnlPVkpMWjdhcWFGbGkxVGxtQUVZbV91dlF0OHlwLVdXc3JUNnVOa1JENFhNZGVfQ0J1blk0NjRVTy1p?oc=5",
+      "source": "AERA DIGITAL",
+      "pubDate": "Sat, 05 Dec 2026 06:02:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-09T05:30:05.701Z"
     },
     {
       "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン | 株式会社そごう・西武のプレスリリース",
