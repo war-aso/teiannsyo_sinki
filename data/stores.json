@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:30:12.167Z",
+  "generatedAt": "2026-12-10T09:22:15.708Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 47
+      "count": 46
     }
   ],
   "itemCount": 75,
   "hotpepper": {},
   "items": [
+    {
+      "title": "船橋市本町4丁目にビストロ「bistro mille」がオープン、ワインのコルクのリースが目印",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lWlpzNnZBb3Byb0tFbFI4RXlyWXlfZTI2MEVCaEdvd1ZiUGlKNmtWQl9fOFFIeW5Ldm5VQVlXV3B4aXFxQ2EtQTVqUHRmandnNXc?oc=5",
+      "source": "船橋つうしん",
+      "pubDate": "Thu, 10 Dec 2026 02:10:34 GMT",
+      "area": "船橋市",
+      "genres": [
+        "ビストロ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-10T09:22:10.010Z"
+    },
     {
       "title": "そごう千葉店に県初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMjMwbVJIMEVWWVFIYzZyZTU3Wk1JMm0yUDBLdmpTenBodEdvVWpnTHBfZFZYQWNFQ3Q0Y1dJUXFOUE5CZ1hJT1A1OTAzY1lSbWhzdXpkTGpfVlRTRTJz?oc=5",
@@ -125,7 +137,7 @@
       "firstSeenAt": "2026-12-09T05:30:05.701Z"
     },
     {
-      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン | 株式会社そごう・西武のプレスリリース",
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YLVVNcmlDendLTzhNbmFZZlBXNDc0QW5zM1daTVpsNV9PVGRUc1k4cVB5Mmd1bDV5d1YzZWFpVmZpa0dkZnRLNERnOVNoSE80cWhPdC1yZktlbHpBY0JwMTNLVlV4UmJ5dUE?oc=5",
       "source": "PR TIMES",
       "pubDate": "Sat, 05 Dec 2026 06:01:03 GMT",
@@ -890,18 +902,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-13T02:31:08.743Z"
-    },
-    {
-      "title": "磯村勇斗 朝ドラ出演直後「ガールズバー」発言で事務所社長から雷！「反省しました」浜田雅功からも忠告",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaG1nRkI5RjdaRU0wdFBNOVRKdTFKdW9rNUZGTkM5cmNDNjd5OHN5V21DS3pJMktmZGJGSVpTcDFyTjNHVXBBd3pVZldBVFIzZG5seFNfVmN2RmtzZ3FpYkRObmtma0RzQW9zOHNxc3dGZVNVSWpmRUZWSWM3bkxMRl9pbWVQWUFyUmhkbTFfRE83RFJvM0E?oc=5",
-      "source": "スポニチ Sponichi Annex",
-      "pubDate": "Sat, 10 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "バー"
-      ],
-      "signal": "hiring",
-      "firstSeenAt": "2026-10-11T00:11:09.705Z"
     }
   ]
 }
