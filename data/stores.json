@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:22:15.708Z",
+  "generatedAt": "2026-12-11T10:51:01.954Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 46
+      "count": 44
     }
   ],
-  "itemCount": 75,
+  "itemCount": 76,
   "hotpepper": {},
   "items": [
+    {
+      "title": "古民家カフェ「お芋ってBETSUBARA」が佐原にオープン",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXMnRJTVRCYlBVY3Utbk52NlpxcWEzaTliMmtELTdKT3RxclZXM3dBRUxjci15c0xvR0E2UmpOSXQ4eTB5YkpV?oc=5",
+      "source": "Dellows News",
+      "pubDate": "Thu, 10 Dec 2026 19:35:50 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-11T10:50:56.998Z"
+    },
     {
       "title": "船橋市本町4丁目にビストロ「bistro mille」がオープン、ワインのコルクのリースが目印",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lWlpzNnZBb3Byb0tFbFI4RXlyWXlfZTI2MEVCaEdvd1ZiUGlKNmtWQl9fOFFIeW5Ldm5VQVlXV3B4aXFxQ2EtQTVqUHRmandnNXc?oc=5",
@@ -65,6 +77,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-09T05:30:05.701Z"
+    },
+    {
+      "title": "そごう千葉店に県内初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOFhHenE4aTIzbmozMVA0aXIyR3JkN2NLWXUxZUhybmhSVjY5QWlnSE5Xcm1UbUZjdmg5UFM3eTFaSWhsSVJSOUxnZEhNdw?oc=5",
+      "source": "NEWSjp",
+      "pubDate": "Tue, 08 Dec 2026 07:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-11T10:50:56.998Z"
     },
     {
       "title": "千葉県初出店！そごう千葉店にカフェ「ラ・プティ・メルスリー」 限定ケーキや生パスタも（ちばとぴ！ニュース）",
@@ -890,18 +914,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-15T23:37:59.144Z"
-    },
-    {
-      "title": "ららぽーとTOKYO-BAYの1階フードコートに担々麺専門店「虎子担々 船橋ららぽーと店」が10月中旬オープン予定！担々麺と麻婆豆腐の本格中華",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nMVhJOUNNb3gtUzBUelR1WkhnV3FkQzZpSTVoNldObXdLUjFQNk45emtHT1FRTldka3NJRklZS3M0ZGw4MlNPS3lORkpIZFBHMFE?oc=5",
-      "source": "船橋つうしん",
-      "pubDate": "Mon, 12 Oct 2026 02:28:24 GMT",
-      "area": "船橋市",
-      "genres": [
-        "中華"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-13T02:31:08.743Z"
     }
   ]
 }
