@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:51:01.954Z",
+  "generatedAt": "2026-12-12T10:57:35.196Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,24 +24,36 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 44
+      "count": 49
     }
   ],
-  "itemCount": 76,
+  "itemCount": 80,
   "hotpepper": {},
   "items": [
+    {
+      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43cEpQZnBialYxc1l6elc3a0FaZnVJZDdiRTJ5XzJGRUlCYWJ6TWhSX0piMmJJMmxueWlQYnpOZnRxMlp2amN1eGhMSVhjMGxHcDhQNE13aGE5Mm1FY05CclNQSGg1aXlL?oc=5",
+      "source": "ニコニコニュース",
+      "pubDate": "Sat, 12 Dec 2026 04:15:17 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-12T10:57:32.324Z"
+    },
     {
       "title": "古民家カフェ「お芋ってBETSUBARA」が佐原にオープン",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXMnRJTVRCYlBVY3Utbk52NlpxcWEzaTliMmtELTdKT3RxclZXM3dBRUxjci15c0xvR0E2UmpOSXQ4eTB5YkpV?oc=5",
@@ -53,6 +65,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-11T10:50:56.998Z"
+    },
+    {
+      "title": "【ラ・プティ・メルスリー】そごう千葉店 12月10日（木）NEW OPEN！",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MlVudFUwRnNxSThSZ0RGS1RKNHRucElQVV9adlR6WVZZTEZrakhPYzdJRjFoSG1ONGNzbkVOV1BGX2hQVEZxeWZiQ2lHRjg?oc=5",
+      "source": "Newscast.jp",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-12T10:57:32.324Z"
     },
     {
       "title": "船橋市本町4丁目にビストロ「bistro mille」がオープン、ワインのコルクのリースが目印",
@@ -242,6 +264,18 @@
       "firstSeenAt": "2026-12-04T10:36:01.456Z"
     },
     {
+      "title": "【柏・新店】丸萬中華 柏西口店の中華そばを食べてきた｜なみなみスープと平打ち麺、チャーシューたっぷりの一杯",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qTDNLVF9lV1AxZW9Pa3RXWDVucFFscGhZQVA5UkJHcHoyZUZGcHdFUVQ1ZzBlYV9GWnBEU2YwaFAzWW9NckpwRHhCVkRJNDZ4NFFQdF9rY19vWUhrWGNGdlA5N3g?oc=5",
+      "source": "ぐんぐるブログ",
+      "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT",
+      "area": "柏市",
+      "genres": [
+        "中華"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-12T10:57:32.324Z"
+    },
+    {
       "title": "埼玉県の繁華街で客引きの集中取り締まり 「キャバクラ、ガールズバー」声かけした男を現行犯逮捕",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Va2RMcExzbm9FUlh5OUl1T081dUpmcFhlSE1RN0w1THhmdFZSSmt1OXdtWVdBcnFNSTVvNWc5OXJJTWZkX2lWaldxOFRkVGkxSVZMMDhONzRZekFUN2lVZUVFQ2FacElQ?oc=5",
       "source": "Infoseek",
@@ -298,6 +332,28 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-01T09:48:38.169Z"
+    },
+    {
+      "title": "GSX1300R HAYABUSAの投稿",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oUV92TnJyZS1icWQ0ZE9ERTBMYWRRR2NrNWljS3JGNVlRSldab294Q1lILUlnLWR2dUhTTVNjMk1vSWRIRy1JOVFqbTFzOWtDRy1INg?oc=5",
+      "source": "GooBike",
+      "pubDate": "Sun, 22 Nov 2026 08:47:25 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-12T10:57:32.325Z"
+    },
+    {
+      "title": "柏駅東口・柏3丁目に居酒屋「おでんトさかな 辰すけ〜タツスケ〜柏駅前店」が11/25（水）オープン予定、全100席で個室も",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hQXlqS1M3U2JNbkI5OGkyOGFSaDJYdVpMZ294N3hHbTFzRlJuWlBzOUVtVE1EdVlYRldocDZ1Z1FvblM0YWpiUEpYSHFiLTQ?oc=5",
+      "source": "柏つうしん",
+      "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+      "area": "柏市",
+      "genres": [
+        "居酒屋"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-12T10:57:32.323Z"
     },
     {
       "title": "なぜキャバクラは深夜営業NG?ガールズバーとの違いは?風営法で定める「接待」の境界線とは?グレーな営業実態と規制緩和の是非を木曽崇氏と新宿区議が議論 - #アベプラ【平日よる9時~生放送】 - 企画 (ニュース) | 無料動画・見逃し配信を見るなら",
@@ -902,18 +958,6 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-10-14T23:50:28.771Z"
-    },
-    {
-      "title": "開店から1年半で閉店へ 沼津発の寿司チェーン 静岡県東部の店舗が10月末で営業終了",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZSGJNNHdHbjYyeExsczNWQkZnZm9FXzlMeG9mb0s4SVAxUEdSaVR1ZlBLY2puYkh6djZJVHNCU1BPQUdSS0JRSTE5ZEN0alZJTXc?oc=5",
-      "source": "静岡ライフ",
-      "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "寿司"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-15T23:37:59.144Z"
     }
   ]
 }
