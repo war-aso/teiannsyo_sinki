@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-12T10:57:35.196Z",
+  "generatedAt": "2026-12-13T09:01:48.684Z",
   "ttlDays": 60,
   "runLog": [
     {
       "label": "居酒屋・ダイニング系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "専門料理系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "カフェ・バー系（開店ニュース）",
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 6
+      "count": 9
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -35,11 +35,11 @@
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
-      "ok": true,
-      "count": 49
+      "ok": false,
+      "error": "HTTP 429"
     }
   ],
-  "itemCount": 80,
+  "itemCount": 79,
   "hotpepper": {},
   "items": [
     {
@@ -352,7 +352,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "opening",
+      "signal": "hiring",
       "firstSeenAt": "2026-12-12T10:57:32.323Z"
     },
     {
@@ -946,18 +946,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-23T23:48:35.752Z"
-    },
-    {
-      "title": "国分町のガールズバーで無許可で風俗営業　当時１７歳の従業員に接客させる　経営者などの男２人に実刑判決",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2VjNzdzhMUTVVU29NcHhtY1B0R2EzNUdhRWRFa0tXRkwtMmxMYkRTbkxIa1VicTFEakRNZGtrXzdLUUIwc3NfZ28yYkpfQVQtMmR0TmhETWN5bWhEanFVemxvYmh5OEpfcGg5alVCRdIBdEFVX3lxTFBZdmhFUG5wUVR6anRnVkhfbnpWdHR3T1YxNnVxQUlvdWRPeWhaMDY3aU9nWTg1WlZ0dXM0ME1WU1pjS29OMHJYVWo4dHVMUTduU1dKTG1ucDFXRHBIOWpTaEhZWE9RdUlzVWdRY1R4OTRsSl95?oc=5",
-      "source": "ｄメニューニュース",
-      "pubDate": "Tue, 13 Oct 2026 21:00:00 GMT",
-      "area": "",
-      "genres": [
-        "バー"
-      ],
-      "signal": "hiring",
-      "firstSeenAt": "2026-10-14T23:50:28.771Z"
     }
   ]
 }
