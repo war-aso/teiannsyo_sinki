@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-13T09:01:48.684Z",
+  "generatedAt": "2026-12-14T09:26:41.487Z",
   "ttlDays": 60,
   "runLog": [
     {
       "label": "居酒屋・ダイニング系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100
     },
     {
       "label": "専門料理系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100
     },
     {
       "label": "カフェ・バー系（開店ニュース）",
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -35,13 +35,25 @@
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 45
     }
   ],
-  "itemCount": 79,
+  "itemCount": 80,
   "hotpepper": {},
   "items": [
+    {
+      "title": "鬼越・金ちゃん テレビ東京のメイク室は「ガールズバーにいるみたい」日テレとは正反対",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14bjJxbXJDU2YwX2NWQ3FjRk1hRUlfNE5kWmQxbW83VE9pQXlKTERUZnVLU2dTcTRwZHVXMnBpbnFjRTF6alVJMlNHMzRweFNQZjdjYmtBak1VZnZN?oc=5",
+      "source": "東スポWEB",
+      "pubDate": "Sun, 13 Dec 2026 09:02:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-14T09:26:38.616Z"
+    },
     {
       "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービ",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43cEpQZnBialYxc1l6elc3a0FaZnVJZDdiRTJ5XzJGRUlCYWJ6TWhSX0piMmJJMmxueWlQYnpOZnRxMlp2amN1eGhMSVhjMGxHcDhQNE13aGE5Mm1FY05CclNQSGg1aXlL?oc=5",
@@ -53,6 +65,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-12T10:57:32.324Z"
+    },
+    {
+      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySE82LUk0Uk1EaDRfWkduYW9hTkFoaldNV0tpTnQyMGtia1NSMXJpWUx6VC1ldlVpc1llMV81WDdrZXRpWlJqZTlQQnVDS2RRR2ZiYXpaeEhhOGpmS2hSUElWVG1mMzJ5anc?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Sat, 12 Dec 2026 01:10:01 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-14T09:26:38.615Z"
     },
     {
       "title": "古民家カフェ「お芋ってBETSUBARA」が佐原にオープン",
@@ -149,6 +173,18 @@
       "firstSeenAt": "2026-12-07T02:24:41.467Z"
     },
     {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YLVVNcmlDendLTzhNbmFZZlBXNDc0QW5zM1daTVpsNV9PVGRUc1k4cVB5Mmd1bDV5d1YzZWFpVmZpa0dkZnRLNERnOVNoSE80cWhPdC1yZktlbHpBY0JwMTNLVlV4UmJ5dUE?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
       "title": "ラ・プティ・メルスリーが千葉初出店、そごうの婦人服フロアに",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRmlQQmkyZ255LTdDdHY1MkRCcXRqQjJtc0MyR2FYNFlfTjRhQTlhbDBRUkRfSUZGaXlSVHhlYWdVemkwVkhKSHJiWUJSazBxSUhRM2pkSTF6b0RDdzlHU2RfcTBKYk55?oc=5",
       "source": "とれまがニュース",
@@ -181,18 +217,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-09T05:30:05.701Z"
-    },
-    {
-      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YLVVNcmlDendLTzhNbmFZZlBXNDc0QW5zM1daTVpsNV9PVGRUc1k4cVB5Mmd1bDV5d1YzZWFpVmZpa0dkZnRLNERnOVNoSE80cWhPdC1yZktlbHpBY0JwMTNLVlV4UmJ5dUE?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Sat, 05 Dec 2026 06:01:03 GMT",
-      "area": "",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-06T02:13:27.515Z"
     },
     {
       "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン (2026年12月5日掲載)",
@@ -352,7 +376,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "hiring",
+      "signal": "opening",
       "firstSeenAt": "2026-12-12T10:57:32.323Z"
     },
     {
@@ -934,18 +958,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-17T22:59:35.877Z"
-    },
-    {
-      "title": "柏駅東口から徒歩2分、SNビル2階に「台湾カフェ 一鼎（イッテイ）」がオープン！台湾マーラータンやスープ春雨、タピオカドリンクも",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DUExkVEppU0dKQTZuQWx1YXQwMU9jRkxuXzZKWUFHRFExb0RUQ0wtQ2g4ejJMUmIxSGh6dkgyRDdjQVI2NVhUQ2JlRGJLWDg?oc=5",
-      "source": "柏つうしん",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-23T23:48:35.752Z"
     }
   ]
 }
