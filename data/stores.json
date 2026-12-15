@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:26:41.487Z",
+  "generatedAt": "2026-12-15T15:20:37.905Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 7
+      "count": 9
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,10 +36,10 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 45
+      "count": 44
     }
   ],
-  "itemCount": 80,
+  "itemCount": 82,
   "hotpepper": {},
   "items": [
     {
@@ -53,6 +53,18 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-12-14T09:26:38.616Z"
+    },
+    {
+      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！…",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EY1F3X3BhbndGYnFOajJFYzBRMzNfUm1GczRYdmhiTkt3SjcwSHM5dHFiNkZGRjl2N0tPN3RkNTZROE9Bck9KMEUzTmhHUWRRX25QUjdn?oc=5",
+      "source": "フーズチャネル",
+      "pubDate": "Sat, 12 Dec 2026 17:16:43 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-15T15:20:34.826Z"
     },
     {
       "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービ",
@@ -94,7 +106,7 @@
       "title": "【ラ・プティ・メルスリー】そごう千葉店 12月10日（木）NEW OPEN！",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MlVudFUwRnNxSThSZ0RGS1RKNHRucElQVV9adlR6WVZZTEZrakhPYzdJRjFoSG1ONGNzbkVOV1BGX2hQVEZxeWZiQ2lHRjg?oc=5",
       "source": "Newscast.jp",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "pubDate": "Thu, 10 Dec 2026 08:02:01 GMT",
       "area": "",
       "genres": [],
       "signal": "opening",
@@ -349,7 +361,7 @@
       "title": "11/26（木）稔台5丁目の中華料理「エイホウ飯店」が11時から再オープン、ヤオコーの隣の赤い看板のお店",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CX25QWVp0Q0xSV1plTlRJaVJQLTJ4RHNBeUhyYUlHMkZQWnlzXzJQSXFXekNBbHNubS1PU044NmZNQ1ltcGt2aHVvaVpLLVk?oc=5",
       "source": "松戸つうしん",
-      "pubDate": "Tue, 24 Nov 2026 02:26:29 GMT",
+      "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "中華"
@@ -400,6 +412,18 @@
       "genres": [],
       "signal": "hiring",
       "firstSeenAt": "2026-11-24T05:13:29.118Z"
+    },
+    {
+      "title": "ロハル津田沼A棟地下1階に「イタリア食堂 ITAMARU ロハル津田沼店」が11/26（木）オープン予定、「メロくて、うまい」街のイタリアン食堂",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00dmpXUnp2LW5ZaXcyaUsxZ2VpbzhyaWxORC15dEd4UVZ2bFlDS3Z1MU5UZHNTcDQxNmtXakJ0NXNnQTUwaW5hTWFjcWZCY1JXalE?oc=5",
+      "source": "船橋つうしん",
+      "pubDate": "Fri, 20 Nov 2026 08:00:00 GMT",
+      "area": "習志野市",
+      "genres": [
+        "イタリアン"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-15T15:20:34.826Z"
     },
     {
       "title": "海鮮居酒屋じんべえ(房総のじんべえ)五井｜メニューは生本マグロ刺身、営業は17時〜翌1時、駐車場は店の前に8台ほど",
@@ -602,7 +626,7 @@
       "firstSeenAt": "2026-11-25T04:03:36.040Z"
     },
     {
-      "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。",
+      "title": "【千葉テレビで紹介されました】千葉県香取市の佐原で、一般社団法人あいのてが運営するレトロカフェがオープン。バスクチーズケーキにおいもペーストが追加されました！【お芋ってBETSUBARA】",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tcnRsZFM3OEQ1TFM5MDcxMnJabEZDamZYemtwMkFPbGZZVF9adHEtdk1vc1pROEtHOTA4dGRJQlBlN204NFIteEdjZ3gteWNGT1R5RHlSTnZfMURIcVdCVWp1UW9OaDdPN2c?oc=5",
       "source": "PR TIMES",
       "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -612,6 +636,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-29T01:56:35.351Z"
+    },
+    {
+      "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xV2hIRlNtNmk0OTBaZFlMVEJXV1ZIWWNhT1RMTXFwalBZbzR4aGtUSDJXWWEyQjMtQ2tFemFQTmZJeExQYjJZWXlFSEFlSzBEUFJZWVY1dmVJcWREa09ZbXY1T0ZCRm1P?oc=5",
+      "source": "ニコニコニュース",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-15T15:20:34.827Z"
     },
     {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。 (2026年11月12日掲載)",
@@ -946,18 +982,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-20T23:46:08.041Z"
-    },
-    {
-      "title": "南相馬市にオープンした庭のある和カフェ『立花』でほっとひといき",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaXNZRG9ybnF1Mzl0cE16bjFtWUZrbVJxem52bUFtaUNMdTFQS2pldWNhWlhyM2xYdmRSdjJUWGtUYm10V0luMFNvREp0b3p1cktTV2NiMEpNaEdHWGJKRjZyOXZHeWo5U2pCZkQ2ckJicXJhZ2tkeFN0b1lldU85UUF5X1lPbFdUZjFqMWR1dGh6ZXc0ZVMwMnduejFJVWJxc0VTWHZKOW5DQnY2a2ZWZEp5MDVnZmpTelJuLUkyRdIBxAFBVV95cUxORUMxdk5seHNqWVgyeDU2d2x2Vk9sVEVKTE9CVzZyQ3R2RmpJVVMxUU4tOXZfempZcjF3ZDVFVGdVcVh1S2toOGU4RHRDWHRiN2lTTm5sNG44WHQxV1g3eXVUSnlHUDQtOFllU2IxUTRiemJ5aVVCb0JRUVpqWXRCNjl5YWcweXpsV1FEVEpSekhfSUlrVWFNMmhhNjZ2UUxQZzR4OFNZNUlXeEozZGJUSG1kUU1lOXMyUm51RUdkTnF5dEpD?oc=5",
-      "source": "ｄメニューニュース",
-      "pubDate": "Fri, 16 Oct 2026 06:00:00 GMT",
-      "area": "",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-17T22:59:35.877Z"
     }
   ]
 }
