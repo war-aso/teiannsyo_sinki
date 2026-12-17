@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:28:30.526Z",
+  "generatedAt": "2026-12-17T01:44:48.016Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,10 +36,10 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 46
+      "count": 47
     }
   ],
-  "itemCount": 84,
+  "itemCount": 85,
   "hotpepper": {},
   "items": [
     {
@@ -153,13 +153,25 @@
       "title": "そごう千葉店に県初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlMjMwbVJIMEVWWVFIYzZyZTU3Wk1JMm0yUDBLdmpTenBodEdvVWpnTHBfZFZYQWNFQ3Q0Y1dJUXFOUE5CZ1hJT1A1OTAzY1lSbWhzdXpkTGpfVlRTRTJz?oc=5",
       "source": "千葉テレビ放送株式会社",
-      "pubDate": "Tue, 08 Dec 2026 07:00:00 GMT",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "カフェ"
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-09T05:30:05.701Z"
+    },
+    {
+      "title": "そごう千葉店に県内初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HRHZsVjdOWWJMWGtMTUEwVzFESnNVdTNOTXowMFBnazYweHo5cm0wNzBEUHB1WlF2TzFIMkMxZklwSzhvZTVJNS1WbHRSWmVuVWpPckQ2YmR6eWZvcnU2bEcxSUJIWnVYbkllQVBqcG03UQ?oc=5",
+      "source": "Infoseek",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-17T01:44:44.544Z"
     },
     {
       "title": "そごう千葉店に県内初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
