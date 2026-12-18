@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:44:48.016Z",
+  "generatedAt": "2026-12-18T00:22:19.225Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 9
+      "count": 5
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,36 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 47
+      "count": 41
     }
   ],
-  "itemCount": 85,
+  "itemCount": 88,
   "hotpepper": {},
   "items": [
+    {
+      "title": "神戸・三宮の路上で客引き行為 風営法違反疑いでガールズバーの従業員ら逮捕|事件・事故",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkckFReVlfUFBjc2N4QUE2emRvVTFhMXFIZkwzS0dicXZkd2RmMEtRQ2JCZjlXamU4dl91NDFyTmlxU0NfMUt3YWdVWlI0a2VBdmpmSTg0c3ZqcVdTcXdEdHZXTlg0T25tQURn?oc=5",
+      "source": "神戸新聞",
+      "pubDate": "Thu, 17 Dec 2026 12:44:46 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-18T00:22:15.148Z"
+    },
+    {
+      "title": "【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBVlJxblBpbG54R2EtdXdaRHl0TDY0Ykk1eFhINEl6ZlNkOGw0N01rZXNPc0dOdlJtdHVtMjZTYkxtU2ZxR2Q5V1gtWkUxVWNqQm1IejdDSFdFeGhhTVNka3JrY0JPWVJxREE?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Thu, 17 Dec 2026 01:00:02 GMT",
+      "area": "",
+      "genres": [
+        "焼肉"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-18T00:22:15.144Z"
+    },
     {
       "title": "【新店】柏駅東口・ハウディーモール沿いに「THE ATTACHMENT 柏店」｜溶岩パスタで話題のイタリアンバルが千葉初出店",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WXhTRDBzaGhTSUc5SlhDMWo3ZGtXQVJZdzcwTVpKaG9wNUtxRjFKTmZJVGdIMXlGdUR1ZEhqWlYxNFFJWVVmN3pwcWNJNVhwUnJHZUpFSkd4MzNmYUpJMkpLZTA?oc=5",
@@ -116,18 +140,6 @@
       "firstSeenAt": "2026-12-16T09:28:23.037Z"
     },
     {
-      "title": "古民家カフェ「お芋ってBETSUBARA」が佐原にオープン",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXMnRJTVRCYlBVY3Utbk52NlpxcWEzaTliMmtELTdKT3RxclZXM3dBRUxjci15c0xvR0E2UmpOSXQ4eTB5YkpV?oc=5",
-      "source": "Dellows News",
-      "pubDate": "Thu, 10 Dec 2026 19:35:50 GMT",
-      "area": "",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-11T10:50:56.998Z"
-    },
-    {
       "title": "【ラ・プティ・メルスリー】そごう千葉店 12月10日（木）NEW OPEN！",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MlVudFUwRnNxSThSZ0RGS1RKNHRucElQVV9adlR6WVZZTEZrakhPYzdJRjFoSG1ONGNzbkVOV1BGX2hQVEZxeWZiQ2lHRjg?oc=5",
       "source": "Newscast.jp",
@@ -196,6 +208,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-08T07:02:57.597Z"
+    },
+    {
+      "title": "古民家カフェ「お芋ってBETSUBARA」が佐原にオープン",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXMnRJTVRCYlBVY3Utbk52NlpxcWEzaTliMmtELTdKT3RxclZXM3dBRUxjci15c0xvR0E2UmpOSXQ4eTB5YkpV?oc=5",
+      "source": "Dellows News",
+      "pubDate": "Mon, 07 Dec 2026 07:19:10 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-11T10:50:56.998Z"
     },
     {
       "title": "【お芋ってBETSUBARA】 千葉県香取市の佐原でレトロカフェがオープン。 自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。 | 一般社団法人あいのてのプレスリリース",
@@ -371,6 +395,18 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-12-01T09:48:38.171Z"
+    },
+    {
+      "title": "柏駅西口近く・旭町の「麺屋こうじ」跡に中華そばとつけそばの「丸萬中華」が11/28（土）オープン、朝5時まで営業",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mLWw1c1FCeXpYWGg2R2hlWTU0ZElzSHdGRmF0Uk8yNkdWa0hBQ0sxZTZLVUpNTjBVZWxrVy1vS3o2OWlOQW8wZlhZQTNfMFE?oc=5",
+      "source": "柏つうしん",
+      "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+      "area": "柏市",
+      "genres": [
+        "中華"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-18T00:22:15.144Z"
     },
     {
       "title": "ペリエ千葉の地下に「くうや」と韓国料理bibim’が12/17オープン｜もんじゃは23時まで",
