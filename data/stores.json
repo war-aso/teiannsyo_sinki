@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:14:56.666Z",
+  "generatedAt": "2026-12-19T23:48:43.731Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -39,9 +39,19 @@
       "count": 42
     }
   ],
-  "itemCount": 91,
+  "itemCount": 86,
   "hotpepper": {},
   "items": [
+    {
+      "title": "GSX1300R HAYABUSAの投稿",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qZVNmSnF6ckQxVTlvOHY5MFg0X2RjNTFjcUVPQWF1eUFwbk5qQm5CTzFXVzdWR1p5dWdGSzVMWGJPY2Z2VDNGeS05T0VqMzVOaGZOVkpZaWVEdw?oc=5",
+      "source": "GooBike",
+      "pubDate": "Fri, 18 Dec 2026 20:06:18 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-19T23:48:39.541Z"
+    },
     {
       "title": "12/19（土）20（日）アトレ松戸7階レストラン街にて「クリスマス・コンサート!」が開催！アコーディオンとヴァイオリンの無料コンサート",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeUM4QnZ1THRacE1JY1g5a3dpbm80QUJfOHlOMC1ZWjYzQVpUZ0pCbFpPdHA1NjZtblFOZjNEd3BLOEJVdUhVeGpBeWRjMkE?oc=5",
@@ -1017,78 +1027,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-06T02:13:27.515Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51TjVZcVdvMzBPMThoUER2ZGVJaFF2a3AydzdOVjV5dmJpdmEtWTlxVkk5RlhsaUxkc21sTkNFVzBtMXdhMmNSdG9sal9MNTRzMnhSYWtIS1NTMkg2N2J4Z29nTXhRbTZuaW5ITkhQeGlqUlp0ODhEcXZIZw?oc=5",
-      "source": "ニコニコニュース",
-      "pubDate": "Tue, 20 Oct 2026 07:51:33 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-20T23:46:08.043Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb19nRUFxc3hpQ1hQaXNXbEpjVzJHOElMeWVISWd5elY3MXdBelBERWpTWTVEazdVclg4c0VxZzFBV1lpTmRsNjBNcHRGSTlpTW9CMko5MEd1WUNfYWlWbmdEWUJLSG90ckwtZ1hETUYzdFVpeUNleG1oODBQUTltN1lQQUk2VWFN?oc=5",
-      "source": "MANTANWEB",
-      "pubDate": "Tue, 20 Oct 2026 07:12:41 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-20T23:46:08.043Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】…",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8yOTI4ZnlweTREZHVEbEM0NElVeFMwQ1Q2Q0tiUDd0NkZuVHhyM0hld2FoRWtIeXVtS240ZzktVVFXaUZWdnZtemw0RHhCQXYzTWFzQzBB?oc=5",
-      "source": "フーズチャネル",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-30T00:46:12.409Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpMXlYeFVFNzA2WlhQSmp6andRUUZYYU81YWlvNEs1cVFlMVRvWXowMnBaOUZJcEllVUIyaXNwMURzZ1pBbUl6dXlLYnhZMkVmZXVUNEZKelpUVlVleFhwdmpCTkl6UDhrWHc?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-21T23:58:04.871Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iZWp3SU53a0RPcFJQUnM3NXlOUE1GbzdvaDVEQnRocHJMcFZzZlNUY3pobXlKamJVa183WVY1aVVheFB3S3NvZTBOY1VqVUZ0VnZDYjR6OTZudw?oc=5",
-      "source": "日本農業新聞",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-02T16:41:30.891Z"
-    },
-    {
-      "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93MHpOcEF4eGtORU5NN2w3RnpTX19xTUs2YWZ5TjhqZkhFOFJ1UXZFb1NWcE12T0tmbG5SS21lU3ZaTzA1LXBQRGFtb000VWU5ZDhQZEpaem8zd2RQTkpjVTBUN1kzWVBOejZrb1p4c0JoMVhfZWc?oc=5",
-      "source": "Mantan Web",
-      "pubDate": "Tue, 20 Oct 2026 06:29:23 GMT",
-      "area": "木更津市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-22T23:56:54.380Z"
     }
   ]
 }
