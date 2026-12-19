@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:22:19.225Z",
+  "generatedAt": "2026-12-19T00:14:56.666Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,36 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 41
+      "count": 42
     }
   ],
-  "itemCount": 88,
+  "itemCount": 91,
   "hotpepper": {},
   "items": [
+    {
+      "title": "12/19（土）20（日）アトレ松戸7階レストラン街にて「クリスマス・コンサート!」が開催！アコーディオンとヴァイオリンの無料コンサート",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9KeUM4QnZ1THRacE1JY1g5a3dpbm80QUJfOHlOMC1ZWjYzQVpUZ0pCbFpPdHA1NjZtblFOZjNEd3BLOEJVdUhVeGpBeWRjMkE?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Fri, 18 Dec 2026 10:58:19 GMT",
+      "area": "松戸市",
+      "genres": [
+        "レストラン"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-19T00:14:53.795Z"
+    },
+    {
+      "title": "【千葉・新店】船橋駅南口・本町2丁目に焼肉「ビーフ鈴木 船橋店」｜名物とろ肉3秒炙り1,199円、柏店で実食したあの味が船橋へ",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMnNDVGVHNUdNN3BPOFQyZzBwUW9wR2x2R0lDazhMdEFQWUJDVzVlVG5TYlN4UXI0UHBtekc4MGx1SWVvanV6OHhUekpXeGpWcUg5QjU2N2xXVUZNVkZRZ05tN1g?oc=5",
+      "source": "ぐんぐるブログ",
+      "pubDate": "Fri, 18 Dec 2026 09:18:26 GMT",
+      "area": "船橋市",
+      "genres": [
+        "焼肉"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-19T00:14:53.793Z"
+    },
     {
       "title": "神戸・三宮の路上で客引き行為 風営法違反疑いでガールズバーの従業員ら逮捕|事件・事故",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkckFReVlfUFBjc2N4QUE2emRvVTFhMXFIZkwzS0dicXZkd2RmMEtRQ2JCZjlXamU4dl91NDFyTmlxU0NfMUt3YWdVWlI0a2VBdmpmSTg0c3ZqcVdTcXdEdHZXTlg0T25tQURn?oc=5",
@@ -116,7 +140,7 @@
       "firstSeenAt": "2026-12-12T10:57:32.324Z"
     },
     {
-      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！",
+      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！ | 株式会社ブッキングリゾートのプレスリリース",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAySE82LUk0Uk1EaDRfWkduYW9hTkFoaldNV0tpTnQyMGtia1NSMXJpWUx6VC1ldlVpc1llMV81WDdrZXRpWlJqZTlQQnVDS2RRR2ZiYXpaeEhhOGpmS2hSUElWVG1mMzJ5anc?oc=5",
       "source": "PR TIMES",
       "pubDate": "Sat, 12 Dec 2026 01:10:01 GMT",
@@ -153,7 +177,7 @@
       "title": "船橋市本町4丁目にビストロ「bistro mille」がオープン、ワインのコルクのリースが目印",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lWlpzNnZBb3Byb0tFbFI4RXlyWXlfZTI2MEVCaEdvd1ZiUGlKNmtWQl9fOFFIeW5Ldm5VQVlXV3B4aXFxQ2EtQTVqUHRmandnNXc?oc=5",
       "source": "船橋つうしん",
-      "pubDate": "Thu, 10 Dec 2026 02:10:34 GMT",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
       "area": "船橋市",
       "genres": [
         "ビストロ"
@@ -745,6 +769,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-13T01:45:02.278Z"
+    },
+    {
+      "title": "ちいかわクリスマスマーケット、来場者に公式アプリのダウンロード呼びかけ フード購入や「鎧さんマーケット」参加に必須",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95clpvN0Qwa244eXRycVZOY2d1aHIwY1kzZ21yaVBEdFlkU1dUR2xYZmlja0tmYlp2eC1WLVJBSzhuampBMDZNOXNUOFFwb2U1MjBvSWVfUzRBdw?oc=5",
+      "source": "オリコンニュース",
+      "pubDate": "Mon, 09 Nov 2026 06:03:12 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-19T00:14:53.795Z"
     },
     {
       "title": "オープンオーブン「サンドウィッチ」（千葉・市川） | お店紹介 | ふくあじ | J:COMチャンネルで放送中",
