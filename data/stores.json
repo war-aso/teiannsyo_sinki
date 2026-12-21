@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:48:43.731Z",
+  "generatedAt": "2026-12-21T00:19:38.288Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 42
+      "count": 45
     }
   ],
-  "itemCount": 86,
+  "itemCount": 90,
   "hotpepper": {},
   "items": [
+    {
+      "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wTjNDUTlIcHUxUHowX0hkYWg1cXNTVFcyNHozVjZxenpUcS1RSUxsWmdUclNRcVU0czYwWTdzNE0xOWM4c2dOMDV1RTVsWGhYUXl0Ym11Sy1pVkZITFRfaXdtaUIyS3lGajF1eTZR?oc=5",
+      "source": "www.tv-tokyo.co.jp",
+      "pubDate": "Sat, 19 Dec 2026 23:49:42 GMT",
+      "area": "香取市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.390Z"
+    },
     {
       "title": "GSX1300R HAYABUSAの投稿",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qZVNmSnF6ckQxVTlvOHY5MFg0X2RjNTFjcUVPQWF1eUFwbk5qQm5CTzFXVzdWR1p5dWdGSzVMWGJPY2Z2VDNGeS05T0VqMzVOaGZOVkpZaWVEdw?oc=5",
@@ -99,6 +111,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-18T00:22:15.144Z"
+    },
+    {
+      "title": "【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Q0pueTZUVFVjTm5LWnlIalhFN09NdWxpajlvVDlxMWZucHRuZ0NmRFJ3U2ttQXpRQUhqeTE0dTl4dmU5akRmMF9EcGJkNVpleEhwb19hUnFiM21KdmhmRE00U2k1alRZRExz?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Thu, 17 Dec 2026 01:00:02 GMT",
+      "area": "",
+      "genres": [
+        "焼肉"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.389Z"
     },
     {
       "title": "【新店】柏駅東口・ハウディーモール沿いに「THE ATTACHMENT 柏店」｜溶岩パスタで話題のイタリアンバルが千葉初出店",
@@ -290,6 +314,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-06T02:13:27.515Z"
+    },
+    {
+      "title": "【そごう千葉店】千葉県初出店 カフェ「ラ・プティ・メルスリー」オープン",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5VWdXdUNNWk82bkVTRmxsOFpxZTdUVVo3Um5XaVQxTXdSZTQwTzNhQ2xjY1AxR0ZvMlV0REVpaGFUcTRuQVVJbV96NDY1bDRzTkk0dFBPOHJndlQ4N1VTXzR3bDRpeGNwak8w?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.390Z"
     },
     {
       "title": "ラ・プティ・メルスリーが千葉初出店、そごうの婦人服フロアに",
@@ -689,6 +725,16 @@
       "firstSeenAt": "2026-11-15T00:56:29.587Z"
     },
     {
+      "title": "【ペリエ千葉】地下１階飲食ゾーンを拡張し、新規２店舗がオープン多彩な食の選択を楽しみながら、思い思いの時間を過ごせる新たな食空間へ",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mOGwyM1B1MWtad2xFUThLbzZkWThSc2Q1WExCZmVQR0paNDVpOWZfMUZYc29kM1RqYWhpajdqQldYN1ZJVENYNm5mbWQ0UDZhYXNlUlpxODlfdkc3TXBTM2Q5V08yRUczeWxJ?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.387Z"
+    },
+    {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。…",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kWFY4ZmZpSC15c183NHpHOEs0QVBkQWNfbzJGQlI1a0xsb0dhWjRuS1Vtdl9CYlJaWC1wZV9qN25CN3phYnhaeUliMWpZY2VWSFBLbWNR?oc=5",
       "source": "フーズチャネル",
@@ -767,6 +813,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-15T15:20:34.827Z"
+    },
+    {
+      "title": "海神5丁目に自家焙煎コーヒーのカフェ「Smile Coffee Roastery」が11/19（木）オープン！店内で焙煎した新鮮な豆で淹れる一杯",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBGOW1Gd2hNaTRVNzlnV3d5X3hzY0JWWnJ1WHE2R3gzMjlweTdFV1ZRbkt4LThuZG1USEpfQmRxc3duX2JoZUgyQkxMTTRXUlhfb3c?oc=5",
+      "source": "船橋つうしん",
+      "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.390Z"
     },
     {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。 (2026年11月12日掲載)",
@@ -1005,28 +1063,14 @@
       "firstSeenAt": "2026-10-23T23:48:35.747Z"
     },
     {
-      "title": "【オープン日決定】松戸駅西口のル・シーナビル2階に「寿司と焼き鳥&PIZZA 大地 松戸店」が11/1（日）オープン、12/30までのオープンフェアでハイボール99円",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5NUWtrRE9UOXB4bmt0S1BSWmZ1M0c3TnhqMWNFVVFWaERNMTU2Tll6Y0RaTTZRVlc0SHl6Zm1oU2VoQURMb3FXUXdLaTFyVFU?oc=5",
-      "source": "松戸つうしん",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "area": "松戸市",
-      "genres": [
-        "寿司"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-30T00:46:12.406Z"
-    },
-    {
-      "title": "今春カフェオープン 地元のめぐみ丁寧に、憩いの場へ 谷屋呉服店（香取市） 【ちばの元気企業】",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95eEZ4bUQ4aWdMT1dJWUdCMVJ0bUxsbjFEc3hiTWxQbTF4Y0o2U1g4ZmxFaW5WSi1VX1hYMDlvM3JrZVFRMHl1MTZkQ3Q5QWh1dDdHcWdGdFM?oc=5",
-      "source": "千葉日報オンライン",
-      "pubDate": "Wed, 21 Oct 2026 07:00:00 GMT",
-      "area": "香取市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-06T02:13:27.515Z"
+      "title": "パワーパフガールズ × ゼッテリア 10月21日よりコラボ開催!",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkZKZVZScGYwUUxzVHFBckdRTkx3Z0hJWTNwb0c2alJ2S3JIQWNwX2U3elZtYVR5MHdTVnNnWThQWkNwdzNieEhCSnFjSGNBX0ctb1ZfeVJCbHpOdkZuNU1Gek1EZjUyODIzVkdHYXFkbk1Eb2YzeFctQTR5N3B1eXBTR2IyQ3V2NWc1Qzdzb3dLcUJodmNwMGFn?oc=5",
+      "source": "コラボカフェ",
+      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-21T00:19:35.391Z"
     }
   ]
 }
