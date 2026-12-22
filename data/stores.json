@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T00:19:38.288Z",
+  "generatedAt": "2026-12-22T02:37:05.794Z",
   "ttlDays": 60,
   "runLog": [
     {
       "label": "居酒屋・ダイニング系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "専門料理系（開店ニュース）",
@@ -23,25 +23,37 @@
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 5
+      "count": 7
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 45
+      "count": 46
     }
   ],
-  "itemCount": 90,
+  "itemCount": 93,
   "hotpepper": {},
   "items": [
+    {
+      "title": "12/22（火）23（水）松戸市本町の「中国菜 戸芽主」にて「バイオリンと自然派中華のマリアージュ」が開催！コース料理とヴィヴァルディの「冬」！",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rQXRxemlEUTh3ZEpSLVh1dEgtd2U4Y0xKb3ZFQVFMcjNfNERXY09UOExHN2FCR1UyWTIzUXdPbnc2Y18td3ZreW9fc3BWSkU?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Mon, 21 Dec 2026 23:28:22 GMT",
+      "area": "松戸市",
+      "genres": [
+        "中華"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-22T02:37:01.316Z"
+    },
     {
       "title": "【お芋ってBETSUBARA】千葉県香取市の佐原でレトロカフェがオープン。自家焙煎のコーヒー豆とおいしいチーズケーキ、お芋のスイーツが食べられます。",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wTjNDUTlIcHUxUHowX0hkYWg1cXNTVFcyNHozVjZxenpUcS1RSUxsWmdUclNRcVU0czYwWTdzNE0xOWM4c2dOMDV1RTVsWGhYUXl0Ym11Sy1pVkZITFRfaXdtaUIyS3lGajF1eTZR?oc=5",
@@ -201,7 +213,7 @@
       "title": "【ラ・プティ・メルスリー】そごう千葉店 12月10日（木）NEW OPEN！",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MlVudFUwRnNxSThSZ0RGS1RKNHRucElQVV9adlR6WVZZTEZrakhPYzdJRjFoSG1ONGNzbkVOV1BGX2hQVEZxeWZiQ2lHRjg?oc=5",
       "source": "Newscast.jp",
-      "pubDate": "Thu, 10 Dec 2026 08:02:01 GMT",
+      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [],
       "signal": "opening",
@@ -247,13 +259,35 @@
       "title": "そごう千葉店に県内初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLOFhHenE4aTIzbmozMVA0aXIyR3JkN2NLWXUxZUhybmhSVjY5QWlnSE5Xcm1UbUZjdmg5UFM3eTFaSWhsSVJSOUxnZEhNdw?oc=5",
       "source": "NEWSjp",
-      "pubDate": "Tue, 08 Dec 2026 07:00:00 GMT",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "カフェ"
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-11T10:50:56.998Z"
+    },
+    {
+      "title": "埼玉県八潮市に「れんげ食堂Toshu 八潮南口店」が新規オープン！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80QnFEZ0VETFJsZl9TQ0FhTHA5RU1vZTdrcVRnY3hMWm9GbmYwLXNKRDB5SGlSNGo0SmsxN1g5eGtaQXN5MC02YXdibnV0Q25HQnNVVG1MaDJwZENRZzJ2cjM5bk1YdG5HWWJR?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-22T02:37:01.313Z"
+    },
+    {
+      "title": "千葉県初出店！そごう千葉店にカフェ「ラ・プティ・メルスリー」 限定ケーキや生パスタも (ちばとぴ！ニュース)",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT1MwVjFCRzhEQU00SlNraUsyM285ZzY3SDlQOWdxcU5SZlpHaTBESVM0YU9kdmpfNy1wdzJRQ1JDbFY2Z1pyMHBBQUNEbUZrYWo4T01uT3l2Q29xWENjc1I4RTl5OWdiWHRrRXZTNUxfbGh5OFBFSlprSlJrc3pLU3lsd1hGYkZseng4UDVn?oc=5",
+      "source": "Yahoo!ニュース",
+      "pubDate": "Mon, 07 Dec 2026 10:35:40 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-22T02:37:01.315Z"
     },
     {
       "title": "千葉県初出店！そごう千葉店にカフェ「ラ・プティ・メルスリー」 限定ケーキや生パスタも（ちばとぴ！ニュース）",
@@ -1022,7 +1056,7 @@
       "title": "【2027年1月末オープン予定】群馬・高崎モントレーに「バンビーナ」が新店！人気のパスタ店が高崎駅近くへ",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKeGdUMEUtbThYT3c2TnpjcFk0Vk1rRjF6UGsxWHUzcENqTWFZWmJWS05JRnpkWDZRcEtYTU1ZSHVJZmRMYTNaeThvbC1KbjM4QTNfME1BTzlzUjJ5NG1aVzdEVGg?oc=5",
       "source": "ぐんぐるブログ",
-      "pubDate": "Sat, 24 Oct 2026 13:30:14 GMT",
+      "pubDate": "Sat, 24 Oct 2026 07:00:00 GMT",
       "area": "",
       "genres": [],
       "signal": "hiring",
