@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-22T02:37:05.794Z",
+  "generatedAt": "2026-12-23T01:13:09.682Z",
   "ttlDays": 60,
   "runLog": [
     {
       "label": "居酒屋・ダイニング系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100
     },
     {
       "label": "専門料理系（開店ニュース）",
@@ -23,8 +23,8 @@
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 7
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,36 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 46
+      "count": 49
     }
   ],
-  "itemCount": 93,
+  "itemCount": 94,
   "hotpepper": {},
   "items": [
+    {
+      "title": "柏駅西口・アサヒスクエア2階に居酒屋「酒場 やまと式 柏店」が2027年2月オープン予定！キンカン入りの「ちょうちんつくね焼き」が名物の総合居酒屋",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85U2ZUcExrbkllU0xIbzZPeXdJRjJRSHExUWcwdk1oVU4wa0FXZm1hVWNfb2FhYTJtT05QUHdxVnBtandpS2RQQTdpQXZfZTQ?oc=5",
+      "source": "柏つうしん",
+      "pubDate": "Tue, 22 Dec 2026 23:28:50 GMT",
+      "area": "柏市",
+      "genres": [
+        "居酒屋"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-23T01:13:01.946Z"
+    },
+    {
+      "title": "松戸「中華蕎麦 とみ田」富田治さんと柏「王道家」店主の初対談も！『ラーメンWalker千葉2027』が12/15（火）発売、小根本「らぁめん かじの葉」も登場",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE14WnJwOGIzV2dFdEdPOGYyWi1UVHB1SHh0cDdmcG9JN3kyZmEwNTg1MXpLVFcxSjJoc3VvVUhDX0FNZEpxcmhJNkg0X1hRejA?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Tue, 22 Dec 2026 01:50:01 GMT",
+      "area": "松戸市",
+      "genres": [
+        "中華"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-23T01:13:01.946Z"
+    },
     {
       "title": "12/22（火）23（水）松戸市本町の「中国菜 戸芽主」にて「バイオリンと自然派中華のマリアージュ」が開催！コース料理とヴィヴァルディの「冬」！",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rQXRxemlEUTh3ZEpSLVh1dEgtd2U4Y0xKb3ZFQVFMcjNfNERXY09UOExHN2FCR1UyWTIzUXdPbnc2Y18td3ZreW9fc3BWSkU?oc=5",
@@ -65,6 +89,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-21T00:19:35.390Z"
+    },
+    {
+      "title": "【閉店】流山おおたかの森S・C本館3階「マンゴツリーカフェ」｜2025年8月オープン、約1年4ヶ月で閉店へ",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUjdVRXZybm56TGRyc3ltRndvYlRtRFpZcF9EY010RDBRSkwwUXdDZVMtcllZSXFhd0djemFPYzFDazVIenFBUUswX0dKU3dQWDhLVEd3VVhYR2ZqYy1ScXk3alQ?oc=5",
+      "source": "ぐんぐるブログ",
+      "pubDate": "Sat, 19 Dec 2026 14:04:20 GMT",
+      "area": "流山市",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-23T01:13:01.945Z"
     },
     {
       "title": "GSX1300R HAYABUSAの投稿",
@@ -213,7 +249,7 @@
       "title": "【ラ・プティ・メルスリー】そごう千葉店 12月10日（木）NEW OPEN！",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB6MlVudFUwRnNxSThSZ0RGS1RKNHRucElQVV9adlR6WVZZTEZrakhPYzdJRjFoSG1ONGNzbkVOV1BGX2hQVEZxeWZiQ2lHRjg?oc=5",
       "source": "Newscast.jp",
-      "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT",
+      "pubDate": "Thu, 10 Dec 2026 08:02:01 GMT",
       "area": "",
       "genres": [],
       "signal": "opening",
@@ -230,6 +266,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-10T09:22:10.010Z"
+    },
+    {
+      "title": "千葉県内7店舗目！北九州のソウルフード資さんうどんは「資さんうどん 千葉千城台店」を2027/1/14（木）午前8時～グランドオープン！24時間いつでも、美味しいお食事と笑顔で幸せをお届けします 。",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4bGVDc1BHRE1uWU14Ykhaa1M1ei1mYnZwT2lmdThwSUY1V2kxVFA0dnZ3Um5xZVRrOVhoU2k2THpFcWhia25Lb2RjNmFZQmpUWmczdlhKMm1xdUVFLVBiX1JLQmpxVHpmTURr?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-23T01:13:01.943Z"
     },
     {
       "title": "そごう千葉店に県初出店のかわいい新カフェ１２月１０日オープン！限定スイーツも",
@@ -511,6 +557,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-18T00:22:15.144Z"
+    },
+    {
+      "title": "【千葉県初上陸】パエリア国際大会で2度優勝したパコ・ロドリゲス氏が手掛けるパエリア専門店「ミゲルフアニ」が、ららぽーとTOKYO-BAYに11月28日オープン！ | ワールドリカーインポーターズ株式会社のプレスリリース",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MbXUyYWJiU0Z4OEdnVUo0VENaRU5WUVgxVlRfenR6MTd1SEI2M2RnNVdkMUtkRmlNb2VzUmJMa1BXX1Vfams0MU1zREliMVZGRG4yMWJyRmIwOWZ0V0c1WUlYNG5MWUlZWmkw?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-23T01:13:01.943Z"
     },
     {
       "title": "ペリエ千葉の地下に「くうや」と韓国料理bibim’が12/17オープン｜もんじゃは23時まで",
@@ -1061,50 +1117,6 @@
       "genres": [],
       "signal": "hiring",
       "firstSeenAt": "2026-10-24T23:04:06.819Z"
-    },
-    {
-      "title": "２時間飲み放題３３０円！千葉中央に居酒屋オープン　レモンサワー１杯５５円も",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWkc5TXlGU0VzSTk1SzYzYjlxVnZZR1FkQ1FDV2NpWnQyM1p1Z0N5UWdiMVJ6RkptLTA2VWhoOC1OSUdKejFGV2tzbURTYW5BODM0bWxmUjNwLWs4VWRMTGdxMVFOcEpqbG1nN0tZZUwzR2RXNkhJUVNXOVEwTzhLUkVR0gGHAUFVX3lxTE5jNDNrNmNBSkQ3SnNOei15bVZYVWlEem9tbUJ3alI4VXpJa29STm9xakZTZ1FRTG9kRGdHQjNXNkhoMmRFUzlUakJiM2dHVUpwaE1wcmNjNi1wVlJveWxZNjdBSGZLZWJsQ3M3UmlicFpLYWNHaURaUHF3d0Rfa0VwTTZvUXJ2dw?oc=5",
-      "source": "ｄメニューニュース",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "居酒屋"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-23T23:48:35.747Z"
-    },
-    {
-      "title": "２時間飲み放題３３０円！千葉中央に居酒屋オープン レモンサワー１杯５５円も",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45NGl0VmlWVG5UdV9uTU9wblVyVXU2YnNZSFdZbnNMWEpyMFMtcXJFRFYyUnRvU0Y0MWtzeFFKR0VIVEJzRWIwdE1GQ1VtUQ?oc=5",
-      "source": "NEWSjp",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "居酒屋"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-25T23:08:49.538Z"
-    },
-    {
-      "title": "鶏ヤロー千葉中央店、11月2日（月）オープン。11月7日まで「2時間飲み放題330円（税込）」のオープンフェアを開催",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mVU1PdkVtSXg5c3Z1d1d0V1UtaG9wU2ZIU2tIVHlwellYZGVmcmFvSnZpeGVjN2FUZVA4RWVmWV83VDA3TnloOG1mbVU1TURKb3pVMWMwUnlXYTZ0cDlZQnJJZWtPb2R5c0E?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-23T23:48:35.747Z"
-    },
-    {
-      "title": "パワーパフガールズ × ゼッテリア 10月21日よりコラボ開催!",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWkZKZVZScGYwUUxzVHFBckdRTkx3Z0hJWTNwb0c2alJ2S3JIQWNwX2U3elZtYVR5MHdTVnNnWThQWkNwdzNieEhCSnFjSGNBX0ctb1ZfeVJCbHpOdkZuNU1Gek1EZjUyODIzVkdHYXFkbk1Eb2YzeFctQTR5N3B1eXBTR2IyQ3V2NWc1Qzdzb3dLcUJodmNwMGFn?oc=5",
-      "source": "コラボカフェ",
-      "pubDate": "Fri, 23 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "hiring",
-      "firstSeenAt": "2026-12-21T00:19:35.391Z"
     }
   ]
 }
