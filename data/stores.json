@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:13:09.682Z",
+  "generatedAt": "2026-12-24T01:18:31.321Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,29 +24,29 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 7
+      "count": 5
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 49
+      "count": 42
     }
   ],
-  "itemCount": 94,
+  "itemCount": 95,
   "hotpepper": {},
   "items": [
     {
       "title": "柏駅西口・アサヒスクエア2階に居酒屋「酒場 やまと式 柏店」が2027年2月オープン予定！キンカン入りの「ちょうちんつくね焼き」が名物の総合居酒屋",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85U2ZUcExrbkllU0xIbzZPeXdJRjJRSHExUWcwdk1oVU4wa0FXZm1hVWNfb2FhYTJtT05QUHdxVnBtandpS2RQQTdpQXZfZTQ?oc=5",
       "source": "柏つうしん",
-      "pubDate": "Tue, 22 Dec 2026 23:28:50 GMT",
+      "pubDate": "Tue, 22 Dec 2026 23:29:02 GMT",
       "area": "柏市",
       "genres": [
         "居酒屋"
@@ -111,6 +111,16 @@
       "genres": [],
       "signal": "hiring",
       "firstSeenAt": "2026-12-19T23:48:39.541Z"
+    },
+    {
+      "title": "ホットニュース「キャバクラ引退したあとなにしてるの？東京の1日に密着#ねぎしこ #リアル #ドキュメンタリー #密着」（2024/11/08 08:55）VALTEN-キャバキャバ",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1oMHZaeFlSTDVuMEpNeUlHd1AydlROUGNQMFY2WWFLWXVSTWRVeGlRVHY2S1VJbzhtQ2lz?oc=5",
+      "source": "Howl.link",
+      "pubDate": "Fri, 18 Dec 2026 16:09:14 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-24T01:18:25.155Z"
     },
     {
       "title": "12/19（土）20（日）アトレ松戸7階レストラン街にて「クリスマス・コンサート!」が開催！アコーディオンとヴァイオリンの無料コンサート",
@@ -795,6 +805,18 @@
       "firstSeenAt": "2026-12-07T02:24:41.467Z"
     },
     {
+      "title": "あっすん逮捕、ホリエモン「完璧に見せしめ」。ガールズバーの風営法問題を解説、インフルエンサーへの攻撃にも言及",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sTllITDQ3RVVXelZTendzd3VBRTFVVUlTUTdtbV95bmlwWEt1Si0yY1d3RnJaam5aNmVZbmtlU042LThvRVNjYmpwR3g3Ql9EU19NdTNhbHZPS0tMQm9n?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "pubDate": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-24T01:18:25.155Z"
+    },
+    {
       "title": "【ペリエ千葉】地下１階飲食ゾーンを拡張し、新規２店舗がオープン多彩な食の選択を楽しみながら、思い思いの時間を過ごせる新",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MbHhjTDZnZEo2alZnRVphazFmbjU0a2d5SW9Ma2RMOURIWG1PNzh0YkpqaFQ3TmhVVVFSMVI2al9VMHZaaHFxWjY2WVRlT1pXdmJoUw?oc=5",
       "source": "ニコニコニュース",
@@ -1107,16 +1129,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-29T00:44:46.399Z"
-    },
-    {
-      "title": "【2027年1月末オープン予定】群馬・高崎モントレーに「バンビーナ」が新店！人気のパスタ店が高崎駅近くへ",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKeGdUMEUtbThYT3c2TnpjcFk0Vk1rRjF6UGsxWHUzcENqTWFZWmJWS05JRnpkWDZRcEtYTU1ZSHVJZmRMYTNaeThvbC1KbjM4QTNfME1BTzlzUjJ5NG1aVzdEVGg?oc=5",
-      "source": "ぐんぐるブログ",
-      "pubDate": "Sat, 24 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "hiring",
-      "firstSeenAt": "2026-10-24T23:04:06.819Z"
     }
   ]
 }
