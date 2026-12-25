@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T01:18:31.321Z",
+  "generatedAt": "2026-12-25T01:12:18.314Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 42
+      "count": 44
     }
   ],
-  "itemCount": 95,
+  "itemCount": 98,
   "hotpepper": {},
   "items": [
+    {
+      "title": "松戸駅西口の「ちょい呑み酒場 忢縁〜GOEN〜」に忘年会・新年会向けの飲み放題付きコースが登場！焼肉店ならではの肉料理と鍋を楽しめる3コース",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rWTY5ODN0ZUlIVWhIa1loVnhDU2s2TTBmRE1nbldxT3B2RVBfSENQR2NMazJ6TkxtbHBySkxPRXVNclJqQm9RV0NSQnVMdlk?oc=5",
+      "source": "松戸つうしん",
+      "pubDate": "Thu, 24 Dec 2026 23:54:38 GMT",
+      "area": "松戸市",
+      "genres": [
+        "焼肉"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-25T01:12:13.892Z"
+    },
     {
       "title": "柏駅西口・アサヒスクエア2階に居酒屋「酒場 やまと式 柏店」が2027年2月オープン予定！キンカン入りの「ちょうちんつくね焼き」が名物の総合居酒屋",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85U2ZUcExrbkllU0xIbzZPeXdJRjJRSHExUWcwdk1oVU4wa0FXZm1hVWNfb2FhYTJtT05QUHdxVnBtandpS2RQQTdpQXZfZTQ?oc=5",
@@ -51,7 +63,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "hiring",
+      "signal": "opening",
       "firstSeenAt": "2026-12-23T01:13:01.946Z"
     },
     {
@@ -186,7 +198,7 @@
       "title": "【新店】柏駅東口・ハウディーモール沿いに「THE ATTACHMENT 柏店」｜溶岩パスタで話題のイタリアンバルが千葉初出店",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15WXhTRDBzaGhTSUc5SlhDMWo3ZGtXQVJZdzcwTVpKaG9wNUtxRjFKTmZJVGdIMXlGdUR1ZEhqWlYxNFFJWVVmN3pwcWNJNVhwUnJHZUpFSkd4MzNmYUpJMkpLZTA?oc=5",
       "source": "ぐんぐるブログ",
-      "pubDate": "Tue, 15 Dec 2026 12:54:31 GMT",
+      "pubDate": "Tue, 15 Dec 2026 08:00:00 GMT",
       "area": "柏市",
       "genres": [
         "バル",
@@ -247,7 +259,7 @@
       "title": "12/12（土）13（日）北小金駅北口・本土寺参道の「スバル」跡にて、いちじく農園「ファーム根本」の北小金新店舗が営業！クリスマスケーキの受け取り場所にも",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE15V3J4MUl0cHlscGdZdEI4MWtYMk1KSXlwUVk3bmktWnItMG8xRHJZaFNVUTB2aTJKMzZ5YXNkdnE5Q1JSdTYtMVAxWXZHVWs?oc=5",
       "source": "松戸つうしん",
-      "pubDate": "Fri, 11 Dec 2026 06:31:06 GMT",
+      "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "バル"
@@ -589,6 +601,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-27T03:34:33.745Z"
+    },
+    {
+      "title": "【千葉・柏エリア初出店！】忘年会シーズンに『銀だこハイボール酒場』が柏駅西口へ、12/1（火）オープン！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuSm9RejJGNTBmc2plVENFVjd2U1pBeDRJNnNPX3ZzaUNGSUxBTEp1WWg4MWlkbm9RODA5enFrc2NJSWx3eDZnWURDa25NSWhkMTNjN3BOam91TUdtTDdmYnBXb2JIVzMxMFU0?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "area": "柏市",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-25T01:12:13.888Z"
     },
     {
       "title": "【続報】本八幡のダンダダン跡に、ちゃん系「なぎちゃんラーメン 本八幡店」が11/25（水）オープン、中華そばともり中華のお店",
@@ -1129,6 +1151,16 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-29T00:44:46.399Z"
+    },
+    {
+      "title": "【PISOLA初の公園内出店！】PISOLA千葉公園店が2026年11月11日（水）オープン | 株式会社ピソラのプレスリリース",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U3ZRUjRaaHV5M1ZxV1NNekpUYmVzeGRmZk5Ic0p6WXpjaWxZRDZSVWdSY0pENEw3aW9yMmxUOFZTTXlhS2lSbTBMNVNRdFAyM0hXQjF3UWNRRnlLa3RHZ1c4X3JVQmNBZUR3?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-25T01:12:13.888Z"
     }
   ]
 }
