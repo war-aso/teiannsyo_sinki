@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:12:18.314Z",
+  "generatedAt": "2026-12-26T01:01:33.009Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -30,16 +30,16 @@
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 44
+      "count": 42
     }
   ],
-  "itemCount": 98,
+  "itemCount": 99,
   "hotpepper": {},
   "items": [
     {
@@ -63,7 +63,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "opening",
+      "signal": "hiring",
       "firstSeenAt": "2026-12-23T01:13:01.946Z"
     },
     {
@@ -230,6 +230,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-15T15:20:34.826Z"
+    },
+    {
+      "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42b3RsTzc5UHRiUkp4WncyaHppRnAxSTlXU2ZZSEFDWFJ1RWIxbXJTRmNJZV9MR2JJem4wM3hVMzlMemMtSi00eUFMMEdBdUdpR3ZoUFV0ZkhEVkQ5MnB0OXhjN2RRdjByWmow?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Sat, 12 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-26T01:01:23.744Z"
     },
     {
       "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービ",
