@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:01:33.009Z",
+  "generatedAt": "2026-12-27T00:31:56.044Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -17,8 +17,8 @@
     {
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
@@ -36,10 +36,10 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 42
+      "count": 47
     }
   ],
-  "itemCount": 99,
+  "itemCount": 100,
   "hotpepper": {},
   "items": [
     {
@@ -63,7 +63,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "hiring",
+      "signal": "opening",
       "firstSeenAt": "2026-12-23T01:13:01.946Z"
     },
     {
@@ -162,13 +162,25 @@
       "title": "神戸・三宮の路上で客引き行為 風営法違反疑いでガールズバーの従業員ら逮捕|事件・事故",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkckFReVlfUFBjc2N4QUE2emRvVTFhMXFIZkwzS0dicXZkd2RmMEtRQ2JCZjlXamU4dl91NDFyTmlxU0NfMUt3YWdVWlI0a2VBdmpmSTg0c3ZqcVdTcXdEdHZXTlg0T25tQURn?oc=5",
       "source": "神戸新聞",
-      "pubDate": "Thu, 17 Dec 2026 12:44:46 GMT",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "バー"
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-12-18T00:22:15.148Z"
+    },
+    {
+      "title": "【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Q0pueTZUVFVjTm5LWnlIalhFN09NdWxpajlvVDlxMWZucHRuZ0NmRFJ3U2ttQXpRQUhqeTE0dTl4dmU5akRmMF9EcGJkNVpleEhwb19hUnFiM21KdmhmRE00U2k1alRZRExz?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Thu, 17 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "焼肉"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-21T00:19:35.389Z"
     },
     {
       "title": "【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
@@ -181,18 +193,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-18T00:22:15.144Z"
-    },
-    {
-      "title": "【千葉駅徒歩5分】A5ランクの和牛雌牛を堪能！「焼肉けっさく千葉店」が2026年12月17日グランドオープン！同じ3F、馬肉専門店「馬菜」と並び、牛か馬か、上質な生食を選べる希少なフロアに！",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01Q0pueTZUVFVjTm5LWnlIalhFN09NdWxpajlvVDlxMWZucHRuZ0NmRFJ3U2ttQXpRQUhqeTE0dTl4dmU5akRmMF9EcGJkNVpleEhwb19hUnFiM21KdmhmRE00U2k1alRZRExz?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Thu, 17 Dec 2026 01:00:02 GMT",
-      "area": "",
-      "genres": [
-        "焼肉"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-21T00:19:35.389Z"
     },
     {
       "title": "【新店】柏駅東口・ハウディーモール沿いに「THE ATTACHMENT 柏店」｜溶岩パスタで話題のイタリアンバルが千葉初出店",
@@ -803,6 +803,18 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-17T03:39:43.002Z"
+    },
+    {
+      "title": "【千葉に新店】全国200店舗展開 行列ができる居酒屋『新時代』が千葉中央駅に2026年11月24日(火)グランドオープン",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMUDdKLUZ2eEFmMjExUTBSTkJhNFZqTnctVFhyNmNqMWE2VWFGdTZ6dXBTM1ktSDZzVnh5Xzd5anA3OXNCdmJpTWh6VHZ6dldweHFjcndzeHRMclg3dkhIM2toVlp4NnJPbURr?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "居酒屋"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-27T00:31:49.544Z"
     },
     {
       "title": "生ビール１０３円が何杯でも！千葉中央に居酒屋「新時代」２４日開店 ４日間限定",
