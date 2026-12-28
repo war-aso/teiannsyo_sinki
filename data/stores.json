@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T00:31:56.044Z",
+  "generatedAt": "2026-12-28T00:52:03.152Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -17,31 +17,63 @@
     {
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
-      "ok": false,
-      "error": "HTTP 429"
+      "ok": true,
+      "count": 100
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 47
+      "count": 66
     }
   ],
-  "itemCount": 100,
+  "itemCount": 101,
   "hotpepper": {},
   "items": [
+    {
+      "title": "Girl'sBar 酒酒 (@shushu_matsudo) on X",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0waVljcmNMRElkWFpHRVJ1X0laQnhjOTQ1YW9id2ZwVFFRLUJNZ2hUS0ZhNFMyWVFZS1Rz?oc=5",
+      "source": "Howl.link",
+      "pubDate": "Fri, 25 Dec 2026 11:10:24 GMT",
+      "area": "",
+      "genres": [],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-28T00:51:56.777Z"
+    },
+    {
+      "title": "パチンコで6万勝ったからガールズバー行こうか迷う",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1HNEVUckRJTzFjYURlNk9NT2tWMDEtVEdOQkJJY2p2djFPUFk4dTl1cXNkdVg3WVRHYko0?oc=5",
+      "source": "Howl.link",
+      "pubDate": "Fri, 25 Dec 2026 07:30:09 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-28T00:51:56.777Z"
+    },
+    {
+      "title": "『PHILOCOFFEA』市川市内初の店舗をリーフシティ市川コミュニティハブに2027年1月末オープン予定",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FNUR0ZXEtVWRBNXk3aXl5X1o2QXZ1OG9Ea3J5aGVEZkx0c1Y5em1kTUFYUVZZSzBPMFotRVpBN19HM2tmVU9ZNWtFVjJ4cG84anJvS2E4SEFtUndaUGFJemxDRktsMVlCd2Nj?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Fri, 25 Dec 2026 05:00:01 GMT",
+      "area": "市川市",
+      "genres": [],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-28T00:51:56.776Z"
+    },
     {
       "title": "松戸駅西口の「ちょい呑み酒場 忢縁〜GOEN〜」に忘年会・新年会向けの飲み放題付きコースが登場！焼肉店ならではの肉料理と鍋を楽しめる3コース",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1rWTY5ODN0ZUlIVWhIa1loVnhDU2s2TTBmRE1nbldxT3B2RVBfSENQR2NMazJ6TkxtbHBySkxPRXVNclJqQm9RV0NSQnVMdlk?oc=5",
@@ -211,7 +243,7 @@
       "title": "鬼越・金ちゃん テレビ東京のメイク室は「ガールズバーにいるみたい」日テレとは正反対",
       "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE14bjJxbXJDU2YwX2NWQ3FjRk1hRUlfNE5kWmQxbW83VE9pQXlKTERUZnVLU2dTcTRwZHVXMnBpbnFjRTF6alVJMlNHMzRweFNQZjdjYmtBak1VZnZN?oc=5",
       "source": "東スポWEB",
-      "pubDate": "Sun, 13 Dec 2026 09:02:00 GMT",
+      "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
       "area": "",
       "genres": [
         "バー"
@@ -442,6 +474,18 @@
       "firstSeenAt": "2026-12-21T00:19:35.390Z"
     },
     {
+      "title": "警察官をガールズバーに誘う 三宮の路上、20歳の女を客引きの疑いで逮捕 |事件・事故",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cXV4YndiWms5OHRveExWSkJWcUlOaDZlQWstX2xPeUowUlc4TmFQYUlQbVRud1BGdXQ0Qlk1ZVphNnNYTkZIV0luSEJ6Y1M1RDNWSUE4VVZ0M3RJenpjbmVMZUxJZDE1NWdN?oc=5",
+      "source": "神戸新聞",
+      "pubDate": "Sat, 05 Dec 2026 08:00:00 GMT",
+      "area": "",
+      "genres": [
+        "バー"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-05T02:50:50.418Z"
+    },
+    {
       "title": "ラ・プティ・メルスリーが千葉初出店、そごうの婦人服フロアに",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRmlQQmkyZ255LTdDdHY1MkRCcXRqQjJtc0MyR2FYNFlfTjRhQTlhbDBRUkRfSUZGaXlSVHhlYWdVemkwVkhKSHJiWUJSazBxSUhRM2pkSTF6b0RDdzlHU2RfcTBKYk55?oc=5",
       "source": "とれまがニュース",
@@ -520,18 +564,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-12-08T07:02:57.597Z"
-    },
-    {
-      "title": "警察官をガールズバーに誘う 三宮の路上、20歳の女を客引きの疑いで逮捕 |事件・事故",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2cXV4YndiWms5OHRveExWSkJWcUlOaDZlQWstX2xPeUowUlc4TmFQYUlQbVRud1BGdXQ0Qlk1ZVphNnNYTkZIV0luSEJ6Y1M1RDNWSUE4VVZ0M3RJenpjbmVMZUxJZDE1NWdN?oc=5",
-      "source": "神戸新聞",
-      "pubDate": "Fri, 04 Dec 2026 23:40:00 GMT",
-      "area": "",
-      "genres": [
-        "バー"
-      ],
-      "signal": "hiring",
-      "firstSeenAt": "2026-12-05T02:50:50.418Z"
     },
     {
       "title": "鎌ケ谷駅東口近く、道野辺本町の「ドルチア」跡に寿司居酒屋「や台ずし 鎌ヶ谷駅前町」がオープンしていました",
@@ -1129,6 +1161,18 @@
       "firstSeenAt": "2026-11-19T02:27:30.486Z"
     },
     {
+      "title": "【1日1組限定】ツリーハウスのあるカフェに泊まれる！？世界の大工アーティスト「HISHIDA」が手掛けた木造建築に宿泊できる「椿森コムナSTAY」が10/31(土)グランドオープン！",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSWxOWEE0eUJuMk1IbWdYN3lfMTlWZVY4QW5JU1d1aVVDUldpenVkR0ZYaEJfa3lpV3RVT2p5d0dwSFlnY2RRQlJYQjVIOVI2SC1UdC1jUUsxdHctLWhlZThBYkdDRC01dUtF?oc=5",
+      "source": "PR TIMES",
+      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-28T00:51:56.776Z"
+    },
+    {
       "title": "お米農家が営む “お米” 由来のカフェ『穴太商店』が千葉県木更津市瓜倉に新店舗をオープン！ 千葉県の地酒を集めた試飲コーナーや愛犬と過ごせるカフェテラスも完備【2026年10月29日(木)OPEN】",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9icWpOSGM3T1J2MjNQb05KLUZ5VC1BVUlmUjgycXFkcXlwYnBjVDEta3ZMRDVxVEo2VUV6T1JjSUVjdkpjWkVqTzlPZFM4cWZKVkxMSzZEcldGXzlSTzl0eG1SbzhWUHo0Y2JKTlBR?oc=5",
       "source": "tv-tokyo.co.jp",
@@ -1151,40 +1195,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-10-30T00:46:12.408Z"
-    },
-    {
-      "title": "野田市山崎、閉園したモンテッソーリ園の園舎に「Cafe & bocca」がオープン！手仕事や本に没頭できるカフェ兼居場所",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3M2hCZVJFUUllcVJKdTVDNGl4bGR4MGczZmZ1aDhkZ05adEJNTmFIcFloLWNYTmpkZElKWTdTYkV3ZFhhWkh4dk1XaExRSlk?oc=5",
-      "source": "柏つうしん",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "area": "野田市",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-30T00:46:12.408Z"
-    },
-    {
-      "title": "柏駅西口の一番ビル4階に「AKABOSHI しゃぶしゃぶ＆Chinese」がオープン！広東料理35年のシェフが作る創作中華と海鮮しゃぶしゃぶ",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBxSVNDTDdfaXpVbXdjcC1HVHIwWENhR2FEZTd2a2xfTV9tS254cHduRVFVM1NKT3Z3RFd6VlVuOTg2WHlMNF9OLUtocjR1aEE?oc=5",
-      "source": "柏つうしん",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "中華"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-29T00:44:46.399Z"
-    },
-    {
-      "title": "【PISOLA初の公園内出店！】PISOLA千葉公園店が2026年11月11日（水）オープン | 株式会社ピソラのプレスリリース",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05U3ZRUjRaaHV5M1ZxV1NNekpUYmVzeGRmZk5Ic0p6WXpjaWxZRDZSVWdSY0pENEw3aW9yMmxUOFZTTXlhS2lSbTBMNVNRdFAyM0hXQjF3UWNRRnlLa3RHZ1c4X3JVQmNBZUR3?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Wed, 28 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-25T01:12:13.888Z"
     }
   ]
 }
