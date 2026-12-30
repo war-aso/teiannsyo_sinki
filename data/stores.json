@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T03:34:07.583Z",
+  "generatedAt": "2026-12-30T01:49:36.504Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -30,7 +30,7 @@
       "label": "専門料理系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (焼肉 OR 寿司 OR 割烹 OR 懐石 OR 会席 OR 中華 OR 韓国料理 OR イタリアン OR フレンチ)",
       "ok": true,
-      "count": 9
+      "count": 5
     },
     {
       "label": "カフェ・バー系（オープニング求人）",
@@ -39,9 +39,21 @@
       "count": 61
     }
   ],
-  "itemCount": 101,
+  "itemCount": 100,
   "hotpepper": {},
   "items": [
+    {
+      "title": "柏駅東口近く・柏4丁目に、居酒屋「サカナとスミビ 魚詩」が11/16（月）オープン！全国から届く旬の魚を刺身と炭火焼きで",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53b3J5amdKRGV6ZWpjRC1sTFdqQ3RVNV92UHJ3eU9ka1VVNFJvUDhISTZZZjB0VHVnWWJZSzVpbWhrM0Zpbms4amRwZjBxV28?oc=5",
+      "source": "柏つうしん",
+      "pubDate": "Mon, 28 Dec 2026 01:05:08 GMT",
+      "area": "柏市",
+      "genres": [
+        "居酒屋"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-30T01:49:32.487Z"
+    },
     {
       "title": "Girl'sBar 酒酒 (@shushu_matsudo) on X",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0waVljcmNMRElkWFpHRVJ1X0laQnhjOTQ1YW9id2ZwVFFRLUJNZ2hUS0ZhNFMyWVFZS1Rz?oc=5",
@@ -250,6 +262,18 @@
       ],
       "signal": "hiring",
       "firstSeenAt": "2026-12-14T09:26:38.616Z"
+    },
+    {
+      "title": "京成船橋駅近く・本町2丁目にカウンター割烹「日本料理 花結」がオープン！新宿の名店で腕を磨いた大将の季節のおまかせコース",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBza3VhYmYwVGFVUE5NNWg5d2hsZFFUeVhCR2U2cFZVcjdBa0JkV3VYZlQwMUw2bk5sNUsyR2M1OXNJVUFPU3d1cERvY1NleE1WZGc?oc=5",
+      "source": "船橋つうしん",
+      "pubDate": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "area": "船橋市",
+      "genres": [
+        "割烹"
+      ],
+      "signal": "opening",
+      "firstSeenAt": "2026-12-30T01:49:32.490Z"
     },
     {
       "title": "【千葉・一宮】釣ヶ崎グランピングリゾートにバーラウンジがオープン。フリードリンクや焚き火など9つのインクルーシブサービス、学割15％OFFプランも！…",
@@ -1161,40 +1185,6 @@
       "genres": [],
       "signal": "hiring",
       "firstSeenAt": "2026-11-04T01:11:54.340Z"
-    },
-    {
-      "title": "【続報】柏の葉、16号沿いの「中華そば 俺屋」跡地に背徳まぜそば「弥栄」が11/1（日）オープン！魚介の旨みと甘辛肉のまぜそば",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zaVNJd1lHbDYwanpSSGowNVVmcjJWeHJBbThoOXowUWl4T0lPZV9CRkhKMkhrb2NZOVZabW01a2ZnRExYWWhiNzRzZmZVU2s?oc=5",
-      "source": "柏つうしん",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "area": "柏市",
-      "genres": [
-        "中華"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-10-31T00:37:18.976Z"
-    },
-    {
-      "title": "マルエツ／東京都大田区「新糀谷店」リニューアルオープン、目標年商37億円",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4WWxBUjZ1Y000UDA1S0pMdXpTMkp5NFRHVVlVNDRtcVo4X3JaNGg5cGtaTnFRTXFCaTZjUmZQdW5COGIyZFhja05TRF9KVzdEU1RwZEpn?oc=5",
-      "source": "流通ニュース",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-11-19T02:27:30.486Z"
-    },
-    {
-      "title": "【1日1組限定】ツリーハウスのあるカフェに泊まれる！？世界の大工アーティスト「HISHIDA」が手掛けた木造建築に宿泊できる「椿森コムナSTAY」が10/31(土)グランドオープン！",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LSWxOWEE0eUJuMk1IbWdYN3lfMTlWZVY4QW5JU1d1aVVDUldpenVkR0ZYaEJfa3lpV3RVT2p5d0dwSFlnY2RRQlJYQjVIOVI2SC1UdC1jUUsxdHctLWhlZThBYkdDRC01dUtF?oc=5",
-      "source": "PR TIMES",
-      "pubDate": "Fri, 30 Oct 2026 07:00:00 GMT",
-      "area": "",
-      "genres": [
-        "カフェ"
-      ],
-      "signal": "opening",
-      "firstSeenAt": "2026-12-28T00:51:56.776Z"
     }
   ]
 }
