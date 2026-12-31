@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T01:49:36.504Z",
+  "generatedAt": "2026-12-31T01:36:07.788Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -17,8 +17,8 @@
     {
       "label": "カフェ・バー系（開店ニュース）",
       "query": "千葉県 (オープン OR 新規開店 OR グランドオープン OR プレオープン) (カフェ OR バー OR スナック OR 創作料理)",
-      "ok": true,
-      "count": 100
+      "ok": false,
+      "error": "HTTP 429"
     },
     {
       "label": "居酒屋・ダイニング系（オープニング求人）",
@@ -36,12 +36,24 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 61
+      "count": 62
     }
   ],
-  "itemCount": 100,
+  "itemCount": 101,
   "hotpepper": {},
   "items": [
+    {
+      "title": "【27年3月OPEN】パティシエの感性を取り入れたパンづくり◎アイデアを活かしてお店の味と個性を育てていきませんか？ヴィエノワズリーを中心としたベーカリーカフェ",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVeXFnaE9WSkg2TDJDSXFtMy1OWGdSeE1heU5TZEZNUDR5Z3ZDQXRmN1Z2S2dXRkVzY1lpd0pwZ05tdzAzUjNQcg?oc=5",
+      "source": "CookBiz",
+      "pubDate": "Mon, 28 Dec 2026 16:06:11 GMT",
+      "area": "",
+      "genres": [
+        "カフェ"
+      ],
+      "signal": "hiring",
+      "firstSeenAt": "2026-12-31T01:36:02.965Z"
+    },
     {
       "title": "柏駅東口近く・柏4丁目に、居酒屋「サカナとスミビ 魚詩」が11/16（月）オープン！全国から届く旬の魚を刺身と炭火焼きで",
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53b3J5amdKRGV6ZWpjRC1sTFdqQ3RVNV92UHJ3eU9ka1VVNFJvUDhISTZZZjB0VHVnWWJZSzVpbWhrM0Zpbms4amRwZjBxV28?oc=5",
@@ -107,7 +119,7 @@
       "genres": [
         "居酒屋"
       ],
-      "signal": "opening",
+      "signal": "hiring",
       "firstSeenAt": "2026-12-23T01:13:01.946Z"
     },
     {
