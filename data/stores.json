@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:50:46.821Z",
+  "generatedAt": "2027-01-02T01:54:15.292Z",
   "ttlDays": 60,
   "runLog": [
     {
@@ -24,7 +24,7 @@
       "label": "居酒屋・ダイニング系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (居酒屋 OR ダイニング OR バル OR レストラン OR ビストロ)",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "label": "専門料理系（オープニング求人）",
@@ -36,10 +36,10 @@
       "label": "カフェ・バー系（オープニング求人）",
       "query": "千葉県 (オープニングスタッフ OR オープニング募集 OR オープニングスタッフ募集) (カフェ OR バー OR スナック OR 創作料理)",
       "ok": true,
-      "count": 61
+      "count": 46
     }
   ],
-  "itemCount": 102,
+  "itemCount": 101,
   "hotpepper": {},
   "items": [
     {
@@ -194,7 +194,7 @@
       "title": "【千葉・新店】船橋駅南口・本町2丁目に焼肉「ビーフ鈴木 船橋店」｜名物とろ肉3秒炙り1,199円、柏店で実食したあの味が船橋へ",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VMnNDVGVHNUdNN3BPOFQyZzBwUW9wR2x2R0lDazhMdEFQWUJDVzVlVG5TYlN4UXI0UHBtekc4MGx1SWVvanV6OHhUekpXeGpWcUg5QjU2N2xXVUZNVkZRZ05tN1g?oc=5",
       "source": "ぐんぐるブログ",
-      "pubDate": "Fri, 18 Dec 2026 09:18:26 GMT",
+      "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT",
       "area": "船橋市",
       "genres": [
         "焼肉"
@@ -1201,16 +1201,6 @@
       ],
       "signal": "opening",
       "firstSeenAt": "2026-11-05T01:24:41.198Z"
-    },
-    {
-      "title": "猿田彦珈琲／「皇居東御苑店」11月3日オープン、限定ブレンドを提供",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zQUE4ZTlIa3dSQlBneDNiZkdxYWpwZFhIZXlBMFEzUExSTldsdEFEajQtLWdPM05VWWx2bDlOS19vZUc1RGN5M2pqdW4xdVZDQUFteg?oc=5",
-      "source": "流通ニュース",
-      "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
-      "area": "",
-      "genres": [],
-      "signal": "opening",
-      "firstSeenAt": "2026-11-19T02:27:30.486Z"
     }
   ]
 }
